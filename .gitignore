@@ -1,0 +1,14 @@
+# Local development utilities
+Launch Website.bat
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Alignment recovery and backups (kept outside repository)
+backups/
+*_backup/
+*.backup
+
