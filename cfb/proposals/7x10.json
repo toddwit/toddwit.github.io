@@ -3,7 +3,7 @@
   "version": 1,
   "name": "7×10 Model",
   "description": "A proposed college football realignment featuring seven power conferences and seven group conferences, each with ten member schools. The model emphasizes balanced conference sizes, regional identities, traditional rivalries, and nine-game round-robin conference schedules.",
-  "publishedDate": "December 14, 2026",
+  "publishedDate": "December 17, 2026",
   "addedSchools": [],
   "assignments": {
     "Boston College": "North Atlantic (NAC)",
@@ -404,19 +404,34 @@
     "UAC"
   ],
   "colorOverrides": {
-    "Pac-10": "#f6fa00",
-    "Mountain West": "#a66be8",
-    "Eastern Athletic (EAC)": "#328bf0",
-    "Gulf Coast (GCC)": "#01cbf4",
-    "Mid-American (MAC)": "#67c69a",
-    "Western Athletic (WAC)": "#e4b7f0",
-    "Mid-Central (MCC)": "#777779",
-    "Sun Belt": "#ba943b",
-    "Big Eight": "#dcc1a3",
-    "ACC": "#fd974e",
-    "SEC": "#ffe436",
-    "North Atlantic (NAC)": "#f24545",
-    "Southwest (SWC)": "#a3dcd4"
+    "Pac-10": "#8055C7",
+    "Mountain West": "#B29AE8",
+    "Eastern Athletic (EAC)": "#174B9B",
+    "Gulf Coast (GCC)": "#00C5DF",
+    "Mid-American (MAC)": "#239447",
+    "Western Athletic (WAC)": "#DA65B5",
+    "Mid-Central (MCC)": "#606870",
+    "Sun Belt": "#9C841C",
+    "Big Eight": "#A66B42",
+    "ACC": "#F28E2B",
+    "SEC": "#E5B700",
+    "North Atlantic (NAC)": "#E53935",
+    "Southwest (SWC)": "#159D91",
+    "Big Ten": "#3498DB",
+    "Big Sky": "#00735B",
+    "CAA": "#8C173B",
+    "FCS Independents": "#C7C5CA",
+    "Ivy League": "#A5D7B5",
+    "MEAC": "#BA3983",
+    "MVFC": "#ED9FAD",
+    "NEC": "#708CB0",
+    "OVC": "#C5A47E",
+    "Patriot League": "#4D315F",
+    "Pioneer": "#9A503D",
+    "Southern": "#817CBB",
+    "Southland": "#A9CF39",
+    "SWAC": "#ED694C",
+    "UAC": "#3F4349"
   },
   "conferenceOrder": {
     "Power": [
@@ -3996,5 +4011,6 @@
       "conferenceId": "conf:38",
       "conferenceName": "West Coast"
     }
-  ]
+  ],
+  "organizerImportedOrder": []
 }
