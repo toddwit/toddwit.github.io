@@ -1,5 +1,9 @@
 # Local development utilities
 Launch Website.bat
+cfb/server.py
+
+# Test and review artifacts
+cfb/review_screenshots/
 
 # OS & Editor artifacts
 .DS_Store

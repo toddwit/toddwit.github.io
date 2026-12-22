@@ -1,9 +1,17 @@
 {
   "format": "college-football-realignment-unified",
   "version": 1,
-  "name": "7×10 Model",
-  "description": "A proposed college football realignment featuring seven power conferences and seven group conferences, each with ten member schools. The model emphasizes balanced conference sizes, regional identities, traditional rivalries, and nine-game round-robin conference schedules.",
-  "publishedDate": "December 17, 2026",
+  "name": "The FBS 2-7-10 Model",
+  "shortTitle": "FBS 2-7-10 Model",
+  "subtitle": "2 Subdivisions · 7 Conferences per Subdivision · 10 Schools per Conference",
+  "description": "A proposed FBS college football realignment featuring two 70-school subdivisions (FBS I-A and FBS I-AA), each comprising seven 10-school regional conferences (140 schools total). The model restores regional conference identities, preserves traditional rivalries, balances nine-game annual conference schedules, eliminates conference championship games, and establishes independent 16-team national championship playoffs for each subdivision.",
+  "publishedDate": "December 21, 2026",
+  "scope": "FBS",
+  "classificationLabels": {
+    "Power": "FBS I-A",
+    "Group": "FBS I-AA",
+    "FBS": "FBS"
+  },
   "addedSchools": [],
   "assignments": {
     "Boston College": "North Atlantic (NAC)",
@@ -12,7 +20,7 @@
     "Duke": "ACC",
     "Florida State": "ACC",
     "Georgia Tech": "ACC",
-    "Louisville": "Big Eight",
+    "Louisville": "Big Central",
     "Miami": "ACC",
     "NC State": "ACC",
     "North Carolina": "ACC",
@@ -37,21 +45,21 @@
     "Tulsa": "Western Athletic (WAC)",
     "UAB": "Sun Belt",
     "UTSA": "Western Athletic (WAC)",
-    "Arizona": "Southwest (SWC)",
-    "Arizona State": "Southwest (SWC)",
-    "BYU": "Pac-10",
+    "Arizona": "Pac-10",
+    "Arizona State": "Pac-10",
+    "BYU": "Big Central",
     "Baylor": "Southwest (SWC)",
-    "Cincinnati": "Big Eight",
-    "Colorado": "Big Eight",
+    "Cincinnati": "Big Central",
+    "Colorado": "Big Central",
     "Houston": "Southwest (SWC)",
-    "Iowa State": "Big Eight",
-    "Kansas": "Big Eight",
-    "Kansas State": "Big Eight",
-    "Oklahoma State": "Big Eight",
+    "Iowa State": "Big Central",
+    "Kansas": "Big Central",
+    "Kansas State": "Big Central",
+    "Oklahoma State": "Southwest (SWC)",
     "TCU": "Southwest (SWC)",
     "Texas Tech": "Southwest (SWC)",
     "UCF": "ACC",
-    "Utah": "Pac-10",
+    "Utah": "Big Central",
     "West Virginia": "North Atlantic (NAC)",
     "Illinois": "Big Ten",
     "Indiana": "Big Ten",
@@ -60,7 +68,7 @@
     "Michigan": "Big Ten",
     "Michigan State": "Big Ten",
     "Minnesota": "Big Ten",
-    "Nebraska": "Big Eight",
+    "Nebraska": "Big Central",
     "Northwestern": "Big Ten",
     "Ohio State": "Big Ten",
     "Oregon": "Pac-10",
@@ -115,14 +123,14 @@
     "Utah State": "Mountain West",
     "Washington State": "Pac-10",
     "Alabama": "SEC",
-    "Arkansas": "Big Eight",
+    "Arkansas": "Southwest (SWC)",
     "Auburn": "SEC",
     "Florida": "SEC",
     "Georgia": "SEC",
     "Kentucky": "SEC",
     "LSU": "SEC",
     "Mississippi State": "SEC",
-    "Missouri": "Big Eight",
+    "Missouri": "Big Central",
     "Oklahoma": "Southwest (SWC)",
     "Ole Miss": "SEC",
     "South Carolina": "ACC",
@@ -144,209 +152,44 @@
     "Southern Miss": "Gulf Coast (GCC)",
     "Troy": "Sun Belt",
     "ULM": "Gulf Coast (GCC)",
-    "Cal Poly": "Big Sky",
-    "Eastern Washington": "Big Sky",
-    "Idaho": "Big Sky",
-    "Idaho State": "Big Sky",
-    "Montana": "Big Sky",
-    "Montana State": "Big Sky",
-    "Northern Arizona": "Big Sky",
-    "Northern Colorado": "Big Sky",
-    "Portland State": "Big Sky",
-    "Southern Utah": "Big Sky",
-    "UC Davis": "Big Sky",
-    "Utah Tech": "Big Sky",
-    "Weber State": "Big Sky",
-    "Albany": "CAA",
-    "Bryant": "CAA",
-    "Campbell": "CAA",
-    "Elon": "CAA",
-    "Hampton": "CAA",
-    "Maine": "CAA",
-    "Monmouth": "CAA",
-    "New Hampshire": "CAA",
-    "North Carolina A&T": "CAA",
-    "Rhode Island": "CAA",
-    "Sacred Heart": "CAA",
-    "Stony Brook": "CAA",
-    "Towson": "CAA",
-    "Chicago State": "FCS Independents",
-    "Merrimack": "FCS Independents",
-    "Brown": "Ivy League",
-    "Columbia": "Ivy League",
-    "Cornell": "Ivy League",
-    "Dartmouth": "Ivy League",
-    "Harvard": "Ivy League",
-    "Penn": "Ivy League",
-    "Princeton": "Ivy League",
-    "Yale": "Ivy League",
-    "Delaware State": "MEAC",
-    "Howard": "MEAC",
-    "Morgan State": "MEAC",
-    "Norfolk State": "MEAC",
-    "North Carolina Central": "MEAC",
-    "South Carolina State": "MEAC",
-    "Illinois State": "MVFC",
-    "Indiana State": "MVFC",
-    "Murray State": "MVFC",
-    "North Dakota": "MVFC",
-    "Northern Iowa": "MVFC",
-    "South Dakota": "MVFC",
-    "South Dakota State": "MVFC",
-    "Southern Illinois": "MVFC",
-    "Youngstown State": "MVFC",
-    "Central Connecticut State": "NEC",
-    "Duquesne": "NEC",
-    "LIU": "NEC",
-    "Mercyhurst": "NEC",
-    "New Haven": "NEC",
-    "Robert Morris": "NEC",
-    "Stonehill": "NEC",
-    "Wagner": "NEC",
-    "Charleston Southern": "OVC",
-    "Eastern Illinois": "OVC",
-    "Gardner-Webb": "OVC",
-    "Lindenwood": "OVC",
-    "Southeast Missouri State": "OVC",
-    "Tennessee State": "OVC",
-    "UT Martin": "OVC",
-    "Western Illinois": "OVC",
-    "Bucknell": "Patriot League",
-    "Colgate": "Patriot League",
-    "Fordham": "Patriot League",
-    "Georgetown": "Patriot League",
-    "Holy Cross": "Patriot League",
-    "Lafayette": "Patriot League",
-    "Lehigh": "Patriot League",
-    "Richmond": "Patriot League",
-    "Villanova": "Patriot League",
-    "William & Mary": "Patriot League",
-    "Butler": "Pioneer",
-    "Davidson": "Pioneer",
-    "Dayton": "Pioneer",
-    "Drake": "Pioneer",
-    "Marist": "Pioneer",
-    "Morehead State": "Pioneer",
-    "Presbyterian": "Pioneer",
-    "San Diego": "Pioneer",
-    "St. Thomas": "Pioneer",
-    "Stetson": "Pioneer",
-    "Valparaiso": "Pioneer",
-    "Alabama A&M": "SWAC",
-    "Alabama State": "SWAC",
-    "Alcorn State": "SWAC",
-    "Arkansas-Pine Bluff": "SWAC",
-    "Bethune-Cookman": "SWAC",
-    "Florida A&M": "SWAC",
-    "Grambling State": "SWAC",
-    "Jackson State": "SWAC",
-    "Mississippi Valley State": "SWAC",
-    "Prairie View A&M": "SWAC",
-    "Southern": "SWAC",
-    "Texas Southern": "SWAC",
     "Chattanooga": "Mid-Central (MCC)",
-    "East Tennessee State": "Southern",
-    "Furman": "Southern",
-    "Mercer": "Southern",
-    "Samford": "Southern",
-    "Tennessee Tech": "Southern",
-    "The Citadel": "Southern",
-    "VMI": "Southern",
-    "Western Carolina": "Southern",
-    "Wofford": "Southern",
-    "East Texas A&M": "Southland",
-    "Houston Christian": "Southland",
-    "Incarnate Word": "Southland",
-    "Lamar": "Southland",
-    "McNeese": "Southland",
-    "Nicholls": "Southland",
-    "Northwestern State": "Southland",
-    "Southeastern Louisiana": "Southland",
-    "Stephen F. Austin": "Southland",
-    "UTRGV": "Southland",
-    "Abilene Christian": "UAC",
-    "Austin Peay": "UAC",
-    "Central Arkansas": "UAC",
-    "Eastern Kentucky": "Mid-Central (MCC)",
-    "North Alabama": "UAC",
-    "Tarleton State": "UAC",
-    "West Florida": "UAC",
-    "West Georgia": "UAC"
+    "Eastern Kentucky": "Mid-Central (MCC)"
   },
   "customConfs": [
-    "Big Ten",
-    "Pac-10",
-    "Sun Belt",
-    "Big Sky",
-    "CAA",
-    "Ivy League",
-    "MEAC",
-    "MVFC",
-    "NEC",
-    "OVC",
-    "Patriot League",
-    "Pioneer",
-    "Southern",
-    "Southland",
-    "SWAC",
-    "UAC",
-    "FCS Independents",
-    "America East",
-    "Atlantic 10",
-    "ASUN",
-    "Big East",
-    "Big South",
-    "Big West",
-    "Horizon League",
-    "Metro (MAAC)",
-    "Missouri Valley",
-    "Ohio Valley",
-    "Summit League",
-    "United Athletic",
-    "West Coast",
-    "Unclassified FBS",
-    "Unclassified FCS",
-    "Mountain West",
-    "Eastern Athletic (EAC)",
-    "Gulf Coast (GCC)",
-    "Mid-American (MAC)",
-    "Western Athletic (WAC)",
-    "Mid-Central (MCC)",
-    "Big Eight",
-    "ACC",
-    "SEC",
     "North Atlantic (NAC)",
-    "Southwest (SWC)"
+    "ACC",
+    "Big Ten",
+    "SEC",
+    "Big Central",
+    "Southwest (SWC)",
+    "Pac-10",
+    "Eastern Athletic (EAC)",
+    "Mid-Central (MCC)",
+    "Sun Belt",
+    "Gulf Coast (GCC)",
+    "Western Athletic (WAC)",
+    "Mountain West",
+    "Mid-American (MAC)"
   ],
   "conferenceGroups": {
-    "Big Ten": "Power",
-    "Pac-10": "Power",
-    "Sun Belt": "Group",
-    "Big Sky": "FCS",
-    "CAA": "FCS",
-    "Ivy League": "FCS",
-    "MEAC": "FCS",
-    "MVFC": "FCS",
-    "NEC": "FCS",
-    "OVC": "FCS",
-    "Patriot League": "FCS",
-    "Pioneer": "FCS",
-    "Southern": "FCS",
-    "Southland": "FCS",
-    "SWAC": "FCS",
-    "UAC": "FCS",
-    "FCS Independents": "FCS",
-    "Mountain West": "Group",
-    "Eastern Athletic (EAC)": "Group",
-    "Gulf Coast (GCC)": "Group",
-    "Mid-American (MAC)": "Group",
-    "Western Athletic (WAC)": "Group",
-    "Mid-Central (MCC)": "Group",
-    "Big Eight": "Power",
-    "ACC": "Power",
-    "SEC": "Power",
     "North Atlantic (NAC)": "Power",
-    "Southwest (SWC)": "Power"
+    "ACC": "Power",
+    "Big Ten": "Power",
+    "SEC": "Power",
+    "Big Central": "Power",
+    "Southwest (SWC)": "Power",
+    "Pac-10": "Power",
+    "Eastern Athletic (EAC)": "Group",
+    "Mid-Central (MCC)": "Group",
+    "Sun Belt": "Group",
+    "Gulf Coast (GCC)": "Group",
+    "Western Athletic (WAC)": "Group",
+    "Mountain West": "Group",
+    "Mid-American (MAC)": "Group",
+    "Atlantic Coast (ACC)": "Power",
+    "Southeastern (SEC)": "Power",
+    "Big Central (BCC)": "Power",
+    "Pacific-10 (Pac-10)": "Power"
   },
   "removedConfs": [
     "NEW PAC-12",
@@ -371,38 +214,12 @@
     "Western Athletic",
     "Metro",
     "Big 8",
-    "Southeastern (SEC)",
-    "Atlantic Coast (ACC)",
     "ACC (Atlantic Coast)",
     "SEC (Southeastern)",
     "NAC (North Atlantic)",
     "SWC (Southwest)"
   ],
-  "hiddenConfs": [
-    "Eastern Athletic (EAC)",
-    "FBS Independent (Group)",
-    "Gulf Coast (GCC)",
-    "Mid-American (MAC)",
-    "Mid-Central (MCC)",
-    "Mountain West",
-    "Sun Belt",
-    "Western Athletic (WAC)",
-    "Big Sky",
-    "CAA",
-    "FCS Independent",
-    "FCS Independents",
-    "Ivy League",
-    "MEAC",
-    "MVFC",
-    "NEC",
-    "OVC",
-    "Patriot League",
-    "Pioneer",
-    "SWAC",
-    "Southern",
-    "Southland",
-    "UAC"
-  ],
+  "hiddenConfs": [],
   "colorOverrides": {
     "Pac-10": "#8055C7",
     "Mountain West": "#B29AE8",
@@ -412,6 +229,7 @@
     "Western Athletic (WAC)": "#DA65B5",
     "Mid-Central (MCC)": "#606870",
     "Sun Belt": "#9C841C",
+    "Big Central": "#A66B42",
     "Big Eight": "#A66B42",
     "ACC": "#F28E2B",
     "SEC": "#E5B700",
@@ -431,7 +249,11 @@
     "Southern": "#817CBB",
     "Southland": "#A9CF39",
     "SWAC": "#ED694C",
-    "UAC": "#3F4349"
+    "UAC": "#3F4349",
+    "Atlantic Coast (ACC)": "#F28E2B",
+    "Southeastern (SEC)": "#E5B700",
+    "Big Central (BCC)": "#A66B42",
+    "Pacific-10 (Pac-10)": "#8055C7"
   },
   "conferenceOrder": {
     "Power": [
@@ -454,1611 +276,310 @@
     ]
   },
   "customFootprints": {
-    "conf:southwest_swc": {
-      "confId": "conf:southwest_swc",
-      "confName": "Southwest (SWC)",
-      "isManual": true,
-      "regions": [
-        {
-          "id": "reg_bezier_1796738263676_hk5t",
-          "type": "bezier",
-          "anchors": [
-            {
-              "point": [
-                -112.30752622037737,
-                34.737303463618744
-              ],
-              "handleIn": [
-                -112.30752622037737,
-                34.737303463618744
-              ],
-              "handleOut": [
-                -112.30752622037737,
-                34.737303463618744
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -113.53826043612571,
-                33.50038653657785
-              ],
-              "handleIn": [
-                -113.53826043612571,
-                33.50038653657785
-              ],
-              "handleOut": [
-                -113.53826043612571,
-                33.50038653657785
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -113.18662208876904,
-                31.648917637947193
-              ],
-              "handleIn": [
-                -113.27453167560819,
-                31.723767201880182
-              ],
-              "handleOut": [
-                -113.0987125019299,
-                31.574068074014203
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -111.34052076514655,
-                30.292490237835974
-              ],
-              "handleIn": [
-                -111.34052076514655,
-                30.292490237835974
-              ],
-              "handleOut": [
-                -111.34052076514655,
-                30.292490237835974
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -108.28138380067595,
-                30.021426115492638
-              ],
-              "handleIn": [
-                -108.28138380067595,
-                30.021426115492638
-              ],
-              "handleOut": [
-                -108.28138380067595,
-                30.021426115492638
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -104.5213116386876,
-                29.859748901289883
-              ],
-              "handleIn": [
-                -104.5213116386876,
-                29.859748901289883
-              ],
-              "handleOut": [
-                -104.5213116386876,
-                29.859748901289883
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -101.49464703915986,
-                29.30098858633169
-              ],
-              "handleIn": [
-                -101.49464703915986,
-                29.377663311977784
-              ],
-              "handleOut": [
-                -101.49464703915986,
-                29.224313860685598
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -98.120339509993,
-                28.530205032021954
-              ],
-              "handleIn": [
-                -98.120339509993,
-                28.530205032021954
-              ],
-              "handleOut": [
-                -98.120339509993,
-                28.530205032021954
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -95.69636604382647,
-                28.47566288184444
-              ],
-              "handleIn": [
-                -95.78427563066565,
-                28.398248882975114
-              ],
-              "handleOut": [
-                -95.6084564569873,
-                28.553076880713764
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -94.11024174466988,
-                29.224313860685598
-              ],
-              "handleIn": [
-                -94.28606091834821,
-                28.612532393213492
-              ],
-              "handleOut": [
-                -93.93442257099154,
-                29.836095328157704
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -93.61418877760408,
-                32.22819500019113
-              ],
-              "handleIn": [
-                -93.61418877760408,
-                31.62964095941785
-              ],
-              "handleOut": [
-                -93.61418877760408,
-                32.826749040964394
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -94.5497896788657,
-                34.737303463618744
-              ],
-              "handleIn": [
-                -94.37397050518733,
-                34.08983195486304
-              ],
-              "handleOut": [
-                -94.72560885254406,
-                35.38477497237445
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -95.69261430777486,
-                36.02709109081015
-              ],
-              "handleIn": [
-                -94.98933761306151,
-                35.743282390141744
-              ],
-              "handleOut": [
-                -96.39589100248821,
-                36.31089979147856
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -97.45080604455819,
-                36.664212791452684
-              ],
-              "handleIn": [
-                -96.92334852352316,
-                36.664212791452684
-              ],
-              "handleOut": [
-                -97.97826356559322,
-                36.664212791452684
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -102.98911001542571,
-                36.5230809869502
-              ],
-              "handleIn": [
-                -102.90120042858653,
-                36.5230809869502
-              ],
-              "handleOut": [
-                -103.07701960226488,
-                36.5230809869502
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -106.85713183634907,
-                36.02709109081015
-              ],
-              "handleIn": [
-                -106.85713183634907,
-                36.02709109081015
-              ],
-              "handleOut": [
-                -106.85713183634907,
-                36.02709109081015
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -109.05487150732822,
-                35.670887658025634
-              ],
-              "handleIn": [
-                -109.05487150732822,
-                35.670887658025634
-              ],
-              "handleOut": [
-                -109.05487150732822,
-                35.670887658025634
-              ],
-              "type": "corner"
-            }
-          ]
-        }
-      ]
-    },
     "custom:1794452603532": {
       "confId": "custom:1794452603532",
       "confName": "Pac-10",
       "isManual": true,
       "regions": [
         {
-          "id": "reg_bezier_1796738311043_csel",
+          "id": "auto_Pac_10_0_0",
           "type": "bezier",
           "anchors": [
             {
               "point": [
-                -123.55995333579072,
-                48.808672325527844
+                -124.87957915378217,
+                44.50582402524611
               ],
               "handleIn": [
-                -123.55995333579072,
-                48.808672325527844
+                -124.65140547796146,
+                46.09383398674553
               ],
               "handleOut": [
-                -123.55995333579072,
-                48.808672325527844
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -124.35113961734322,
-                47.22143353240336
-              ],
-              "handleIn": [
-                -124.35113961734322,
-                47.34095274947121
-              ],
-              "handleOut": [
-                -124.35113961734322,
-                47.10191431533551
+                -125.19093988614569,
+                42.33886088703766
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -124.96650672521739,
-                45.64668833372338
+                -123.49966868609722,
+                37.02888260323299
               ],
               "handleIn": [
-                -124.96650672521739,
-                45.76970844215696
+                -124.71277218165856,
+                38.942482384262725
               ],
               "handleOut": [
-                -124.96650672521739,
-                45.5236682252898
+                -122.51588099998895,
+                35.47701509349063
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -125.14232589889573,
-                44.02639639912232
+                -119.51183233303193,
+                33.42873884310217
               ],
               "handleIn": [
-                -125.14232589889573,
-                44.27971568086858
+                -121.17678014587236,
+                34.386540985856364
               ],
               "handleOut": [
-                -125.14232589889573,
-                43.77307711737606
+                -117.10528222092745,
+                32.044311754011204
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -125.2302354857349,
-                41.83887416186901
+                -108.3428804428851,
+                30.904910031497298
               ],
               "handleIn": [
-                -125.2302354857349,
-                41.904388249317236
+                -111.32953978092868,
+                29.11730398661545
               ],
               "handleOut": [
-                -125.2302354857349,
-                41.77336007442078
+                -107.30164768649469,
+                31.528119362987965
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -124.98046875000001,
-                38.44494337693866
+                -109.64829706740736,
+                35.02258635038151
               ],
               "handleIn": [
-                -124.98046875000001,
-                38.44494337693866
+                -108.0748266936541,
+                33.645849810955
               ],
               "handleOut": [
-                -124.98046875000001,
-                38.44494337693866
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -123.82368209630823,
-                36.88181755936464
-              ],
-              "handleIn": [
-                -123.91585623299014,
-                37.09118712732713
-              ],
-              "handleOut": [
-                -123.57421875000001,
-                36.31517234933928
+                -111.22176744116062,
+                36.39932288980801
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -122.76876705423823,
-                35.1041810882765
+                -114.37178850613583,
+                38.700803634172125
               ],
               "handleIn": [
-                -123.12040540159491,
-                35.39230391433404
+                -113.59552918150771,
+                37.03506552069399
               ],
               "handleOut": [
-                -122.41712870688154,
-                34.81605826221895
+                -114.7599181684499,
+                39.53367269091119
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -120.13147944906322,
-                33.43373345341701
+                -115.4442197022277,
+                42.58544425738491
               ],
               "handleIn": [
-                -120.21938903590237,
-                33.507111240080285
+                -115.56365651343042,
+                41.444908223168596
               ],
               "handleOut": [
-                -120.04356986222407,
-                33.36035566675374
+                -115.324782891025,
+                43.72598029160122
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -118.81283564647572,
-                32.62318347873869
+                -114.47750847427046,
+                45.644768217751924
               ],
               "handleIn": [
-                -118.98865482015405,
-                32.62318347873869
+                -114.5125285931848,
+                44.70763579507402
               ],
               "handleOut": [
-                -118.63701647279738,
-                32.62318347873869
+                -114.4074682364418,
+                47.519033063107734
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -117.58210143072739,
-                32.992539261996946
+                -115.80104010137221,
+                48.52122270174306
               ],
               "handleIn": [
-                -117.58210143072739,
-                32.992539261996946
+                -114.86788687944932,
+                47.86360112907349
               ],
               "handleOut": [
-                -117.58210143072739,
-                32.992539261996946
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -115.64809052026573,
-                34.091335914867344
-              ],
-              "handleIn": [
-                -115.64809052026573,
-                34.091335914867344
-              ],
-              "handleOut": [
-                -115.64809052026573,
-                34.091335914867344
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -114.24153713083906,
-                35.96244608979167
-              ],
-              "handleIn": [
-                -114.24153713083906,
-                35.89133928618296
-              ],
-              "handleOut": [
-                -114.24153713083906,
-                36.033552893400376
+                -116.90716647523871,
+                49.30074373694289
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -112.92289332825155,
-                37.02229110771151
+                -119.5299064384091,
+                49.4591436095172
               ],
               "handleIn": [
-                -113.01080291509072,
-                37.02229110771151
+                -118.20174658374368,
+                49.44915227176413
               ],
               "handleOut": [
-                -112.83498374141237,
-                37.02229110771151
+                -120.85806629307451,
+                49.46913494727027
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -111.25261117830742,
-                38.41271038284709
+                -123.04539025432632,
+                48.67724281386806
               ],
               "handleIn": [
-                -111.34052076514661,
-                38.34387601223027
+                -122.21980589390037,
+                49.340709087955176
               ],
               "handleOut": [
-                -111.16470159146823,
-                38.48154475346391
+                -124.28702196086867,
+                47.67942744621375
               ],
               "type": "smooth"
-            },
-            {
-              "point": [
-                -110.63724407043321,
-                39.234380580544276
-              ],
-              "handleIn": [
-                -110.63724407043321,
-                39.234380580544276
-              ],
-              "handleOut": [
-                -110.63724407043321,
-                39.234380580544276
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -110.37351530991575,
-                40.38212061782238
-              ],
-              "handleIn": [
-                -110.37351530991575,
-                40.31520404040716
-              ],
-              "handleOut": [
-                -110.37351530991575,
-                40.4490371952376
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -110.1976961362374,
-                42.10026033308264
-              ],
-              "handleIn": [
-                -110.1976961362374,
-                42.03508141610093
-              ],
-              "handleOut": [
-                -110.1976961362374,
-                42.165439250064345
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -111.25261117830742,
-                43.327175706778
-              ],
-              "handleIn": [
-                -111.16470159146829,
-                43.0719709452743
-              ],
-              "handleOut": [
-                -111.34052076514655,
-                43.5823804682817
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -112.65916456773405,
-                45.15299023250611
-              ],
-              "handleIn": [
-                -112.65916456773405,
-                45.15299023250611
-              ],
-              "handleOut": [
-                -112.65916456773405,
-                45.15299023250611
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -113.8898987834824,
-                46.1360733177497
-              ],
-              "handleIn": [
-                -113.8898987834824,
-                46.1360733177497
-              ],
-              "handleOut": [
-                -113.8898987834824,
-                46.1360733177497
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -115.29645217290906,
-                47.34068391504697
-              ],
-              "handleIn": [
-                -115.03272341239155,
-                47.34068391504697
-              ],
-              "handleOut": [
-                -115.56018093342657,
-                47.34068391504697
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -117.40628225704907,
-                48.050545996347665
-              ],
-              "handleIn": [
-                -117.40628225704907,
-                48.050545996347665
-              ],
-              "handleOut": [
-                -117.40628225704907,
-                48.050545996347665
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -119.86775068854573,
-                48.57660713188409
-              ],
-              "handleIn": [
-                -119.86775068854573,
-                48.57660713188409
-              ],
-              "handleOut": [
-                -119.86775068854573,
-                48.57660713188409
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -121.45012325165071,
-                48.982019588328214
-              ],
-              "handleIn": [
-                -121.45012325165071,
-                48.982019588328214
-              ],
-              "handleOut": [
-                -121.45012325165071,
-                48.982019588328214
-              ],
-              "type": "corner"
             }
           ]
         }
       ]
     },
-    "conf:2": {
-      "confId": "conf:2",
-      "confName": "Big 8",
+    "conf:big_eight": {
+      "confId": "conf:big_eight",
+      "confName": "Big Central",
       "isManual": true,
       "regions": [
         {
-          "id": "reg_bezier_1796738407156_om2e",
+          "id": "auto_Big_Central_0_0",
           "type": "bezier",
           "anchors": [
             {
               "point": [
-                -94.30701038086376,
-                43.08993130661552
+                -113.43949933452635,
+                40.42545936546028
               ],
               "handleIn": [
-                -94.30701038086376,
-                43.08993130661552
+                -113.35997252216868,
+                42.11574898076631
               ],
               "handleOut": [
-                -94.30701038086376,
-                43.08993130661552
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -99.58044788086377,
-                42.41237426410342
-              ],
-              "handleIn": [
-                -99.58044788086377,
-                42.41237426410342
-              ],
-              "handleOut": [
-                -99.58044788086377,
-                42.41237426410342
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -103.09607288086377,
-                41.858455365273514
-              ],
-              "handleIn": [
-                -103.05212756836377,
-                41.858455365273514
-              ],
-              "handleOut": [
-                -103.14001819336377,
-                41.858455365273514
+                -113.63330208510115,
+                36.306310527442704
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -105.16150256836377,
-                41.3986523803371
+                -102.56372600499942,
+                37.724208331668
               ],
               "handleIn": [
-                -104.94177600586379,
-                41.464606117173986
+                -108.83505924313408,
+                37.83791183982959
               ],
               "handleOut": [
-                -105.38122913086376,
-                41.33269864350021
+                -96.29239276686477,
+                37.61050482350641
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -106.43591663086376,
-                40.83591645160751
+                -84.35403789273624,
+                37.37931127364735
               ],
               "handleIn": [
-                -106.34802600586376,
-                40.96902556853526
+                -87.06756804347926,
+                36.052014076257024
               ],
               "handleOut": [
-                -106.52380725586376,
-                40.70280733467976
+                -83.11618779624324,
+                37.98479375314537
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -106.74353381836377,
-                39.999615999570025
+                -82.98683187818091,
+                39.08776348536022
               ],
               "handleIn": [
-                -106.74353381836377,
-                40.2018731218551
+                -83.68193056230864,
+                38.01885016984013
               ],
               "handleOut": [
-                -106.74353381836377,
-                39.79735887728495
+                -82.23367088924641,
+                40.24596422460149
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -106.47986194336376,
-                38.879831075734494
+                -89.57490166012833,
+                41.92230462895432
               ],
               "handleIn": [
-                -106.74353381836374,
-                39.119671260948486
+                -87.30153890840603,
+                41.27469610173939
               ],
               "handleOut": [
-                -106.21619006836377,
-                38.6399908905205
+                -91.84826441185064,
+                42.56991315616926
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -104.19470569336376,
-                38.088763274421254
+                -96.53599641872938,
+                43.47510799810275
               ],
               "handleIn": [
-                -104.32654163086376,
-                38.12335426595552
+                -94.57947788208524,
+                43.28374175356599
               ],
               "handleOut": [
-                -104.06286975586376,
-                38.05417228288699
+                -99.3368272976769,
+                43.74905607313919
               ],
               "type": "smooth"
-            },
-            {
-              "point": [
-                -101.29431506836377,
-                36.93865263652228
-              ],
-              "handleIn": [
-                -101.38220569336377,
-                36.973780630288715
-              ],
-              "handleOut": [
-                -101.20642444336377,
-                36.90352464275584
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -99.36072131836377,
-                35.98453502612762
-              ],
-              "handleIn": [
-                -99.44861194336379,
-                36.020097770716745
-              ],
-              "handleOut": [
-                -99.27283069336376,
-                35.94897228153849
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -97.82263538086376,
-                35.62818771941013
-              ],
-              "handleIn": [
-                -98.17419788086376,
-                35.6996488518555
-              ],
-              "handleOut": [
-                -97.47107288086376,
-                35.55672658696476
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -95.71326038086377,
-                35.27024495709541
-              ],
-              "handleIn": [
-                -95.71326038086377,
-                35.27024495709541
-              ],
-              "handleOut": [
-                -95.71326038086377,
-                35.27024495709541
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -93.69177600586376,
-                35.27024495709541
-              ],
-              "handleIn": [
-                -93.77966663086376,
-                35.27024495709541
-              ],
-              "handleOut": [
-                -93.60388538086376,
-                35.27024495709541
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -92.10974475586377,
-                35.735259740418215
-              ],
-              "handleIn": [
-                -92.10974475586377,
-                35.699601007650266
-              ],
-              "handleOut": [
-                -92.10974475586377,
-                35.770918473186164
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -90.65954944336376,
-                36.374666430427474
-              ],
-              "handleIn": [
-                -90.65954944336376,
-                36.374666430427474
-              ],
-              "handleOut": [
-                -90.65954944336376,
-                36.374666430427474
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -88.37439319336377,
-                36.72764209113215
-              ],
-              "handleIn": [
-                -88.46228381836379,
-                36.692433255824284
-              ],
-              "handleOut": [
-                -88.28650256836376,
-                36.76285092644001
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -86.39685413086376,
-                37.28904142738955
-              ],
-              "handleIn": [
-                -86.39685413086376,
-                37.28904142738955
-              ],
-              "handleOut": [
-                -86.39685413086376,
-                37.28904142738955
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -85.03454944336376,
-                37.56818333512654
-              ],
-              "handleIn": [
-                -85.03454944336376,
-                37.56818333512654
-              ],
-              "handleOut": [
-                -85.03454944336376,
-                37.56818333512654
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -83.89197131836376,
-                38.22696358817941
-              ],
-              "handleIn": [
-                -83.89197131836376,
-                38.22696358817941
-              ],
-              "handleOut": [
-                -83.89197131836376,
-                38.22696358817941
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -83.58435413086376,
-                38.914028132588975
-              ],
-              "handleIn": [
-                -83.58435413086376,
-                38.914028132588975
-              ],
-              "handleOut": [
-                -83.58435413086376,
-                38.914028132588975
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -83.49646350586377,
-                39.458938368550754
-              ],
-              "handleIn": [
-                -83.49646350586377,
-                39.42502185177567
-              ],
-              "handleOut": [
-                -83.49646350586377,
-                39.49285488532584
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -83.97986194336376,
-                39.696006556610406
-              ],
-              "handleIn": [
-                -83.97986194336376,
-                39.662205884484734
-              ],
-              "handleOut": [
-                -83.97986194336376,
-                39.72980722873608
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -84.77087756836377,
-                39.898562056877424
-              ],
-              "handleIn": [
-                -84.59509631836379,
-                39.898562056877424
-              ],
-              "handleOut": [
-                -84.94665881836376,
-                39.898562056877424
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -86.08923694336377,
-                39.898562056877424
-              ],
-              "handleIn": [
-                -85.82556506836379,
-                39.93227987288767
-              ],
-              "handleOut": [
-                -86.35290881836376,
-                39.86484424086718
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -87.09997913086376,
-                39.696006556610406
-              ],
-              "handleIn": [
-                -87.01208850586374,
-                39.696006556610406
-              ],
-              "handleOut": [
-                -87.18786975586377,
-                39.696006556610406
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -89.29724475586376,
-                39.62835553489618
-              ],
-              "handleIn": [
-                -89.29724475586376,
-                39.62835553489618
-              ],
-              "handleOut": [
-                -89.29724475586376,
-                39.62835553489618
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -90.83533069336377,
-                40.10052061154455
-              ],
-              "handleIn": [
-                -90.70349475586377,
-                39.96621357956461
-              ],
-              "handleOut": [
-                -90.96716663086377,
-                40.2348276435245
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -91.67029163086377,
-                40.90237099762424
-              ],
-              "handleIn": [
-                -91.58240100586379,
-                40.63722008293458
-              ],
-              "handleOut": [
-                -91.75818225586376,
-                41.167521912313894
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -91.89001819336376,
-                41.8911729033104
-              ],
-              "handleIn": [
-                -91.84607288086376,
-                41.76047026390612
-              ],
-              "handleOut": [
-                -91.93396350586376,
-                42.021875542714675
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -92.24158069336377,
-                42.477222552931124
-              ],
-              "handleIn": [
-                -92.24158069336377,
-                42.477222552931124
-              ],
-              "handleOut": [
-                -92.24158069336377,
-                42.477222552931124
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -93.16443225586376,
-                42.961444002755336
-              ],
-              "handleIn": [
-                -93.16443225586376,
-                42.961444002755336
-              ],
-              "handleOut": [
-                -93.16443225586376,
-                42.961444002755336
-              ],
-              "type": "corner"
-            }
-          ]
-        }
-      ]
-    },
-    "conf:8": {
-      "confId": "conf:8",
-      "confName": "Mountain West",
-      "isManual": true,
-      "regions": [
-        {
-          "id": "reg_bezier_1796741954906_m4t8",
-          "type": "bezier",
-          "anchors": [
-            {
-              "point": [
-                -117.60329624101742,
-                44.54778972815646
-              ],
-              "handleIn": [
-                -117.60329624101742,
-                44.54778972815646
-              ],
-              "handleOut": [
-                -117.60329624101742,
-                44.54778972815646
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -119.59203406310459,
-                43.74509719341467
-              ],
-              "handleIn": [
-                -118.68880889054861,
-                44.203816705246254
-              ],
-              "handleOut": [
-                -120.49525923566057,
-                43.28637768158309
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -120.95923672479172,
-                42.107001899612335
-              ],
-              "handleIn": [
-                -120.95923672479172,
-                42.17167341485821
-              ],
-              "handleOut": [
-                -120.95923672479172,
-                41.977658869120575
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -123.75585834385343,
-                39.52056930318706
-              ],
-              "handleIn": [
-                -123.75585834385343,
-                39.52056930318706
-              ],
-              "handleOut": [
-                -123.75585834385343,
-                39.52056930318706
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -129.55078125000003,
-                36.22749402657995
-              ],
-              "handleIn": [
-                -129.02343750000003,
-                36.511826113293
-              ],
-              "handleOut": [
-                -130.07812500000003,
-                35.9431619398669
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -142.38281250000003,
-                30.350212548469067
-              ],
-              "handleIn": [
-                -142.38281250000003,
-                30.350212548469067
-              ],
-              "handleOut": [
-                -142.38281250000003,
-                30.350212548469067
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -153.28125,
-                26.167997934348897
-              ],
-              "handleIn": [
-                -153.28125,
-                26.167997934348897
-              ],
-              "handleOut": [
-                -153.28125,
-                26.167997934348897
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -157.85156250000003,
-                24.097743267370948
-              ],
-              "handleIn": [
-                -157.85156250000003,
-                24.097743267370948
-              ],
-              "handleOut": [
-                -157.85156250000003,
-                24.097743267370948
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -159.52160017999424,
-                22.917922936146045
-              ],
-              "handleIn": [
-                -158.95737742059305,
-                23.60203383506723
-              ],
-              "handleOut": [
-                -160.08582293939543,
-                22.233812037224865
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -159.96082169500582,
-                21.289374355860424
-              ],
-              "handleIn": [
-                -160.10845353760476,
-                21.361299671686226
-              ],
-              "handleOut": [
-                -159.7410468804249,
-                21.182301432627796
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -159.25787040249713,
-                19.973348786110602
-              ],
-              "handleIn": [
-                -159.59842968614382,
-                20.378976610143198
-              ],
-              "handleOut": [
-                -158.91731111885048,
-                19.567720962078006
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -158.3788097458382,
-                19.559790136497412
-              ],
-              "handleIn": [
-                -158.3788097458382,
-                19.559790136497412
-              ],
-              "handleOut": [
-                -158.3788097458382,
-                19.559790136497412
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -155.4784191208382,
-                19.80805412808859
-              ],
-              "handleIn": [
-                -156.89316126093667,
-                19.201700964226397
-              ],
-              "handleOut": [
-                -153.45649082669377,
-                20.67464499543324
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -148.49131709207802,
-                22.755920681486405
-              ],
-              "handleIn": [
-                -148.49131709207802,
-                22.755920681486405
-              ],
-              "handleOut": [
-                -148.49131709207802,
-                22.755920681486405
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -142.20703125000003,
-                25.534749121665417
-              ],
-              "handleIn": [
-                -142.20703125000003,
-                25.534749121665417
-              ],
-              "handleOut": [
-                -142.20703125000003,
-                25.534749121665417
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -134.82421875000003,
-                28.357062592550115
-              ],
-              "handleIn": [
-                -134.82421875000003,
-                28.357062592550115
-              ],
-              "handleOut": [
-                -134.82421875000003,
-                28.357062592550115
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -126.56250000000001,
-                30.19828609902929
-              ],
-              "handleIn": [
-                -126.56250000000001,
-                30.19828609902929
-              ],
-              "handleOut": [
-                -126.56250000000001,
-                30.19828609902929
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -120.23437500000001,
-                30.955556269663806
-              ],
-              "handleIn": [
-                -120.23437500000001,
-                30.955556269663806
-              ],
-              "handleOut": [
-                -120.23437500000001,
-                30.955556269663806
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -116.3671875,
-                30.955556269663806
-              ],
-              "handleIn": [
-                -116.3671875,
-                30.955556269663806
-              ],
-              "handleOut": [
-                -116.3671875,
-                30.955556269663806
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -110.39062500000001,
-                30.955556269663806
-              ],
-              "handleIn": [
-                -110.39062500000001,
-                30.955556269663806
-              ],
-              "handleOut": [
-                -110.39062500000001,
-                30.955556269663806
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -107.9736424629162,
-                31.052933985705163
-              ],
-              "handleIn": [
-                -107.9736424629162,
-                31.052933985705163
-              ],
-              "handleOut": [
-                -107.9736424629162,
-                31.052933985705163
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -106.50992266818527,
-                31.54257233445155
-              ],
-              "handleIn": [
-                -107.0435395398421,
-                31.19148277754237
-              ],
-              "handleOut": [
-                -105.97630579652844,
-                31.89366189136073
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -105.79522001337268,
-                32.35991449730053
-              ],
-              "handleIn": [
-                -105.79522001337268,
-                32.35991449730053
-              ],
-              "handleOut": [
-                -105.79522001337268,
-                32.35991449730053
-              ],
-              "type": "corner"
             },
             {
               "point": [
                 -105.98166418419336,
-                33.2482145462089
+                44.03621750607097
               ],
               "handleIn": [
-                -105.77763715628653,
-                32.930232316989986
+                -102.49575958115985,
+                44.02197187533768
               ],
               "handleOut": [
-                -106.1856912121002,
-                33.56619677542781
+                -107.72461648571013,
+                44.04334032143761
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -106.83108363874858,
-                34.14363482031264
+                -111.23310145655083,
+                43.203907127817956
               ],
               "handleIn": [
-                -106.78707111345047,
-                34.067558151223025
+                -109.82419412993005,
+                43.724846865844036
               ],
               "handleOut": [
-                -106.98360187010506,
-                34.40726611477818
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -107.81503186392995,
-                35.073524426708325
-              ],
-              "handleIn": [
-                -107.63925061392995,
-                34.78561395944022
-              ],
-              "handleOut": [
-                -107.99081311392995,
-                35.36143489397643
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -108.984375,
-                38.18880907439426
-              ],
-              "handleIn": [
-                -108.984375,
-                37.91279948248244
-              ],
-              "handleOut": [
-                -108.984375,
-                38.46481866630607
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -109.30658523049534,
-                40.755796864115034
-              ],
-              "handleIn": [
-                -108.95502273049533,
-                40.4898659826683
-              ],
-              "handleOut": [
-                -109.48236648049536,
-                40.8887623048384
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -110.14558399918833,
-                42.47487550448787
-              ],
-              "handleIn": [
-                -109.60689127787374,
-                41.760870258411686
-              ],
-              "handleOut": [
-                -110.68427672050292,
-                43.188880750564046
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -111.63713736575373,
-                43.744783289143115
-              ],
-              "handleIn": [
-                -111.63713736575373,
-                43.744783289143115
-              ],
-              "handleOut": [
-                -111.63713736575373,
-                43.744783289143115
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -114.4337999280638,
-                44.68073354660419
-              ],
-              "handleIn": [
-                -112.83214228811977,
-                44.55709290026534
-              ],
-              "handleOut": [
-                -116.03545756800783,
-                44.80437419294303
+                -112.64200878317159,
+                42.68296738979187
               ],
               "type": "smooth"
             }
@@ -2066,297 +587,162 @@
         }
       ]
     },
-    "conf:western_athletic_wac": {
-      "confId": "conf:western_athletic_wac",
-      "confName": "Western Athletic (WAC)",
+    "conf:southwest_swc": {
+      "confId": "conf:southwest_swc",
+      "confName": "Southwest (SWC)",
       "isManual": true,
       "regions": [
         {
-          "id": "reg_bezier_1796742210751_yq8g",
+          "id": "auto_Southwest_SWC__0_0",
           "type": "bezier",
           "anchors": [
             {
               "point": [
-                -107.10329462299653,
-                42.23702367788091
+                -96.95130567247658,
+                28.916720315439193
               ],
               "handleIn": [
-                -107.10329462299653,
-                42.23702367788091
+                -97.46162419498556,
+                29.081264337727422
               ],
               "handleOut": [
-                -107.10329462299653,
-                42.23702367788091
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -108.33403358464966,
-                38.62584629285825
-              ],
-              "handleIn": [
-                -108.33403358464966,
-                38.62584629285825
-              ],
-              "handleOut": [
-                -108.33403358464966,
-                38.62584629285825
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -108.50985343631439,
-                35.183198574711575
-              ],
-              "handleIn": [
-                -108.50985343631439,
-                35.255064540401555
-              ],
-              "handleOut": [
-                -108.50985343631439,
-                35.111332609021595
+                -96.4029384170617,
+                28.739908089511154
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -108.24612365881728,
-                32.92612900252933
+                -95.13388643102314,
+                28.60088564389286
               ],
               "handleIn": [
-                -108.24612365881728,
-                32.99993268264616
+                -95.65929179810246,
+                28.456044817038475
               ],
               "handleOut": [
-                -108.24612365881728,
-                32.8523253224125
+                -94.71837687765033,
+                28.715431004574967
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -107.80657402965545,
-                31.288369035548502
+                -94.12095529527346,
+                29.334918789998813
               ],
               "handleIn": [
-                -107.80657402965545,
-                31.288369035548502
+                -94.46541034467052,
+                28.95777526622067
               ],
               "handleOut": [
-                -107.80657402965545,
-                31.288369035548502
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -106.22419536467287,
-                30.45857722587962
-              ],
-              "handleIn": [
-                -106.22419536467287,
-                30.45857722587962
-              ],
-              "handleOut": [
-                -106.22419536467287,
-                30.45857722587962
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -103.93853729303135,
-                29.774349753873746
-              ],
-              "handleIn": [
-                -103.93853729303135,
-                29.774349753873746
-              ],
-              "handleOut": [
-                -103.93853729303135,
-                29.774349753873746
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -101.7407891472222,
-                29.238915281150497
-              ],
-              "handleIn": [
-                -101.7407891472222,
-                29.238915281150497
-              ],
-              "handleOut": [
-                -101.7407891472222,
-                29.238915281150497
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -99.27931122391593,
-                28.546366851231937
-              ],
-              "handleIn": [
-                -99.27931122391593,
-                28.546366851231937
-              ],
-              "handleOut": [
-                -99.27931122391593,
-                28.546366851231937
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -97.69693255893334,
-                28.700665172924168
-              ],
-              "handleIn": [
-                -97.69693255893334,
-                28.700665172924168
-              ],
-              "handleOut": [
-                -97.69693255893334,
-                28.700665172924168
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -96.55410352311259,
-                29.085415426780884
-              ],
-              "handleIn": [
-                -96.55410352311259,
-                29.085415426780884
-              ],
-              "handleOut": [
-                -96.55410352311259,
-                29.085415426780884
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -94.70799508063288,
-                29.926809397414402
-              ],
-              "handleIn": [
-                -94.79590500646525,
-                29.926809397414402
-              ],
-              "handleOut": [
-                -94.62008515480052,
-                29.926809397414402
+                -93.05568255624739,
+                30.501284953840372
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -94.44426530313578,
-                32.03644574102693
+                -92.85646946638593,
+                35.96022296929667
               ],
               "handleIn": [
-                -94.44426530313578,
-                32.03644574102693
+                -92.18210813838083,
+                34.523405862536215
               ],
               "handleOut": [
-                -94.44426530313578,
-                32.03644574102693
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -94.44426530313578,
-                34.678806708119524
-              ],
-              "handleIn": [
-                -94.44426530313578,
-                34.678806708119524
-              ],
-              "handleOut": [
-                -94.44426530313578,
-                34.678806708119524
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -94.53217522896814,
-                36.53652612026064
-              ],
-              "handleIn": [
-                -94.3563553773034,
-                36.60717649697096
-              ],
-              "handleOut": [
-                -94.70799508063288,
-                36.46587574355032
+                -93.08010011952747,
+                36.436698020112985
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -95.93873404228603,
-                38.281707275746754
+                -93.58132558377666,
+                36.70365959719456
               ],
               "handleIn": [
-                -95.85082411645368,
-                38.143854710692516
+                -93.20543460154866,
+                36.37488354956135
               ],
               "handleOut": [
-                -96.02664396811838,
-                38.41955984080099
+                -93.97028511099698,
+                37.04386615200679
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -98.0485722622628,
-                39.85110645300285
+                -96.61388426220816,
+                36.96744946416934
               ],
               "handleIn": [
-                -98.0485722622628,
-                39.85110645300285
+                -95.86591931133967,
+                36.986198799189914
               ],
               "handleOut": [
-                -98.0485722622628,
-                39.85110645300285
+                -97.36184921307665,
+                36.948700129148776
               ],
-              "type": "corner"
+              "type": "smooth"
             },
             {
               "point": [
-                -101.65287922138984,
-                41.18730034224075
+                -98.43772342344484,
+                36.66841891894786
               ],
               "handleIn": [
-                -101.65287922138984,
-                41.18730034224075
+                -97.74550652639738,
+                36.82722266344915
               ],
               "handleOut": [
-                -101.65287922138984,
-                41.18730034224075
+                -100.26118899204391,
+                36.2500917132731
               ],
-              "type": "corner"
+              "type": "smooth"
             },
             {
               "point": [
-                -104.20226707052844,
-                42.367032694378956
+                -103.15817771984148,
+                33.97786773278026
               ],
               "handleIn": [
-                -104.11435714469607,
-                42.367032694378956
+                -103.24831935858685,
+                35.481509384184406
               ],
               "handleOut": [
-                -104.2901769963608,
-                42.367032694378956
+                -103.12707157913006,
+                33.45899000391788
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -102.78576561466645,
+                32.7508751584901
+              ],
+              "handleIn": [
+                -103.01194691303026,
+                33.21000792447275
+              ],
+              "handleOut": [
+                -102.2069749926438,
+                31.575969270441703
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -98.52216652395629,
+                29.375344384842634
+              ],
+              "handleIn": [
+                -99.82154036312886,
+                29.79717727173926
+              ],
+              "handleOut": [
+                -97.91703531480525,
+                29.178892650005505
               ],
               "type": "smooth"
             }
@@ -2364,327 +750,280 @@
         }
       ]
     },
-    "conf:mid_american_mac": {
-      "confId": "conf:mid_american_mac",
-      "confName": "Mid-American (MAC)",
+    "conf:4": {
+      "confId": "conf:4",
+      "confName": "SEC",
       "isManual": true,
       "regions": [
         {
-          "id": "reg_bezier_1796742248824_doh5",
+          "id": "auto_SEC_0_0",
           "type": "bezier",
           "anchors": [
             {
               "point": [
-                -97.78484248476573,
-                48.40766032889113
+                -81.51849430278519,
+                32.175612478499346
               ],
               "handleIn": [
-                -97.78484248476573,
-                48.40766032889113
+                -81.24004939767121,
+                31.314689711064887
               ],
               "handleOut": [
-                -97.78484248476573,
-                48.40766032889113
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -99.01558144641884,
-                47.465576619892616
-              ],
-              "handleIn": [
-                -99.01558144641884,
-                47.465576619892616
-              ],
-              "handleOut": [
-                -99.01558144641884,
-                47.465576619892616
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -98.31230203975993,
-                45.89800495225193
-              ],
-              "handleIn": [
-                -98.31230203975993,
-                45.959205050395106
-              ],
-              "handleOut": [
-                -98.31230203975993,
-                45.836804854108756
+                -81.78507417071405,
+                32.9998497815511
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -96.90574322644206,
-                44.0958373451222
+                -82.1774324514259,
+                35.496456056584165
               ],
               "handleIn": [
-                -96.99365315227443,
-                44.15899204585086
+                -81.99251661529247,
+                34.20439672968135
               ],
               "handleOut": [
-                -96.81783330060968,
-                44.03268264439354
+                -82.36234828755931,
+                36.788515383486974
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -94.09262559980631,
-                42.36703368524489
+                -83.35553400877556,
+                38.34227776232568
               ],
               "handleIn": [
-                -94.18053552563867,
-                42.36703368524489
+                -82.72364165401228,
+                37.85192764679776
               ],
               "handleOut": [
-                -94.00471567397395,
-                42.36703368524489
+                -83.83454000688116,
+                38.713987666297584
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -90.48831864067932,
-                41.054881657206565
+                -84.13313774251999,
+                38.685509760012025
               ],
               "handleIn": [
-                -90.57622856651172,
-                41.121191674528305
+                -83.53691358254731,
+                38.56078184326124
               ],
               "handleOut": [
-                -90.40040871484693,
-                40.988571639884825
+                -84.9490337379883,
+                38.85619222246832
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -87.67520101404358,
-                40.722664277851614
+                -87.36355901968818,
+                37.85750715625203
               ],
               "handleIn": [
-                -87.67520101404358,
-                40.722664277851614
+                -86.29229097391048,
+                38.70406656007977
               ],
               "handleOut": [
-                -87.67520101404358,
-                40.722664277851614
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -85.0379032390726,
-                40.522533735720884
-              ],
-              "handleIn": [
-                -85.0379032390726,
-                40.522533735720884
-              ],
-              "handleOut": [
-                -85.0379032390726,
-                40.522533735720884
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -82.4006054641016,
-                40.38878038666802
-              ],
-              "handleIn": [
-                -82.4006054641016,
-                40.38878038666802
-              ],
-              "handleOut": [
-                -82.4006054641016,
-                40.38878038666802
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -80.29076724412481,
-                40.25476087861969
-              ],
-              "handleIn": [
-                -80.29076724412481,
-                40.25476087861969
-              ],
-              "handleOut": [
-                -80.29076724412481,
-                40.25476087861969
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -78.09301909831568,
-                41.31945378576318
-              ],
-              "handleIn": [
-                -78.18092902414806,
-                41.253477842074226
-              ],
-              "handleOut": [
-                -78.0051091724833,
-                41.385429729452134
+                -88.43482706546588,
+                37.010947752424286
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -77.4776496174891,
-                42.626246085231266
+                -90.17569671139925,
+                34.994003757575776
               ],
               "handleIn": [
-                -77.4776496174891,
-                42.49704291262773
+                -89.53329087406817,
+                35.820644632562576
               ],
               "handleOut": [
-                -77.4776496174891,
-                42.755449257834805
+                -91.21899755488627,
+                33.651495529883434
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -78.09301909831568,
-                43.96946057085253
+                -92.28561435736901,
+                30.289125777321082
               ],
               "handleIn": [
-                -77.91719924665097,
-                43.90623849731153
+                -92.96347638722632,
+                31.28397117615198
               ],
               "handleOut": [
-                -78.26883894998039,
-                44.03268264439354
+                -92.0147356792284,
+                29.89157820167901
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -79.851217614963,
-                44.848437238278414
+                -91.39563001887402,
+                29.471017102475052
               ],
               "handleIn": [
-                -79.851217614963,
-                44.848437238278414
+                -91.8087867419251,
+                29.76285592834903
               ],
               "handleOut": [
-                -79.851217614963,
-                44.848437238278414
-              ],
-              "type": "corner"
-            },
-            {
-              "point": [
-                -82.7522451674311,
-                44.848437238278414
-              ],
-              "handleIn": [
-                -81.87314590910746,
-                44.848437238278414
-              ],
-              "handleOut": [
-                -83.63134442575473,
-                44.848437238278414
+                -89.72011332870451,
+                28.287493281344236
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -85.0379032390726,
-                44.972926892116675
+                -82.16901142607307,
+                28.70340215325416
               ],
               "handleIn": [
-                -84.94999331324023,
-                44.972926892116675
+                -83.93480102610258,
+                27.65013096095629
               ],
               "handleOut": [
-                -85.12581316490498,
-                44.972926892116675
+                -81.72667423056437,
+                28.967250703105943
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -87.58729108821122,
-                44.848437238278414
+                -81.25443181030083,
+                29.529444213572795
               ],
               "handleIn": [
-                -87.58729108821122,
-                44.848437238278414
+                -81.44856865813776,
+                29.12974911314953
               ],
               "handleOut": [
-                -87.58729108821122,
-                44.848437238278414
+                -80.96440047518037,
+                30.126569926225958
               ],
-              "type": "corner"
-            },
+              "type": "smooth"
+            }
+          ]
+        }
+      ]
+    },
+    "conf:1": {
+      "confId": "conf:1",
+      "confName": "ACC",
+      "isManual": true,
+      "regions": [
+        {
+          "id": "auto_ACC_0_0",
+          "type": "bezier",
+          "anchors": [
             {
               "point": [
-                -89.87294915985277,
-                45.40651725177023
+                -83.17971524859959,
+                27.766245803893014
               ],
               "handleIn": [
-                -89.78503923402043,
-                45.40651725177023
+                -83.82197286513768,
+                28.59301966558546
               ],
               "handleOut": [
-                -89.9608590856851,
-                45.40651725177023
+                -82.50258248733557,
+                26.894577405585245
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -91.63114767650008,
-                46.38518055434436
+                -80.7735927000717,
+                25.209196689487186
               ],
               "handleIn": [
-                -91.54323775066771,
-                46.38518055434436
+                -81.703058470188,
+                25.32902980630831
               ],
               "handleOut": [
-                -91.71905760233244,
-                46.38518055434436
+                -80.23614210224135,
+                25.139904863638314
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -93.6530759706445,
-                47.28702343886728
+                -79.36116515427574,
+                25.54789550264997
               ],
               "handleIn": [
-                -93.6530759706445,
-                47.28702343886728
+                -79.90049041301248,
+                25.27375962816206
               ],
               "handleOut": [
-                -93.6530759706445,
-                47.28702343886728
+                -78.32893778093094,
+                26.072570638995394
               ],
-              "type": "corner"
+              "type": "smooth"
             },
             {
               "point": [
-                -95.76291419062129,
-                48.52421468501451
+                -76.70934866654582,
+                34.51205918473098
               ],
               "handleIn": [
-                -95.67500426478892,
-                48.52421468501451
+                -76.21539607053249,
+                31.805594850882652
               ],
               "handleOut": [
-                -95.85082411645365,
-                48.52421468501451
+                -77.20330126255915,
+                37.218523518579296
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -81.2158684460325,
+                36.75946382360216
+              ],
+              "handleIn": [
+                -80.30474816498426,
+                36.898427974388696
+              ],
+              "handleOut": [
+                -82.12698872708073,
+                36.62049967281562
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -85.47337755303327,
+                33.89527433526542
+              ],
+              "handleIn": [
+                -84.59905954607241,
+                35.519297726306284
+              ],
+              "handleOut": [
+                -86.34769555999414,
+                32.271250944224555
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -84.7264356920989,
+                29.80251790576445
+              ],
+              "handleIn": [
+                -84.87202399600388,
+                30.068601882244554
+              ],
+              "handleOut": [
+                -84.21223429308756,
+                28.862739439426424
               ],
               "type": "smooth"
             }
@@ -2703,612 +1042,121 @@
           "anchors": [
             {
               "point": [
-                -86.99524200492155,
-                41.3809423286713
+                -87.89666501147084,
+                41.78342978781705
               ],
               "handleIn": [
-                -87.24626362562539,
-                41.62790489638888
+                -87.82841295017298,
+                41.91421836641808
               ],
               "handleOut": [
-                -86.49319876351386,
-                40.88701719323616
+                -88.370476413943,
+                40.87548475764641
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -84.0454302220899,
-                39.334319311455715
+                -85.59754557158972,
+                39.0395088460735
               ],
               "handleIn": [
-                -85.13514536411604,
-                40.24996614418472
+                -87.14727900608568,
+                40.13886458545138
               ],
               "handleOut": [
-                -82.95571508006375,
-                38.41867247872672
+                -84.04781213709374,
+                37.940153106695625
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -82.15574260842632,
-                37.002727768457156
+                -80.34052939737347,
+                36.19417240024003
               ],
               "handleIn": [
-                -82.76420926520937,
-                37.453639911823544
+                -81.87042983382257,
+                36.25420427893959
               ],
               "handleOut": [
-                -81.54727595164327,
-                36.55181562509077
+                -78.50222534168887,
+                36.12203904864761
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -80.46387196508094,
-                36.22665855010813
+                -73.29188870989478,
+                38.79774120618702
               ],
               "handleIn": [
-                -80.43677441626552,
-                36.2102956047613
+                -75.72732602291957,
+                37.58235860790594
               ],
               "handleOut": [
-                -80.49096951389636,
-                36.243021495454954
+                -70.85645139687,
+                40.013123804468094
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -78.88186746953411,
-                36.562719333940635
+                -69.43852130645904,
+                42.65787313674462
               ],
               "handleIn": [
-                -79.32744854359085,
-                36.43394246801727
+                -68.42181227896671,
+                41.266982229280536
               ],
               "handleOut": [
-                -77.99070532142065,
-                36.82027306578736
+                -70.13490631683005,
+                43.61055040509574
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -75.9221978402224,
-                38.00121254491418
+                -78.63721938493264,
+                44.28143844970393
               ],
               "handleIn": [
-                -77.64473610010604,
-                37.13232184087421
+                -76.18303650642724,
+                44.39039594952266
               ],
               "handleOut": [
-                -74.19965958033875,
-                38.87010324895415
+                -81.09140226343801,
+                44.1724809498852
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -69.98828363402315,
-                41.41255088201791
+                -84.479307531079,
+                43.7001831631945
               ],
               "handleIn": [
-                -71.0680309380686,
-                40.68612967818679
+                -83.46089438739445,
+                43.79665536315709
               ],
               "handleOut": [
-                -69.44840998200041,
-                41.77576148393347
+                -84.98851410292127,
+                43.65194706321321
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -69.49950694116909,
-                41.91859202617575
+                -87.27535523583394,
+                43.06785251817653
               ],
               "handleIn": [
-                -69.51214067904532,
-                41.81655912295988
+                -86.64065873455516,
+                43.55824907267414
               ],
               "handleOut": [
-                -69.48687320329284,
-                42.020624929391616
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -69.44371401594968,
-                42.35973976790094
-              ],
-              "handleIn": [
-                -69.39787503049547,
-                42.18389309679695
-              ],
-              "handleOut": [
-                -69.53539198685809,
-                42.71143311010892
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -70.5383514594736,
-                43.522710935265785
-              ],
-              "handleIn": [
-                -69.40365816588778,
-                43.198172002117175
-              ],
-              "handleOut": [
-                -71.67304475305943,
-                43.847249868414394
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -76.25187377746462,
-                44.306973366792576
-              ],
-              "handleIn": [
-                -74.60617267097923,
-                44.54326855651348
-              ],
-              "handleOut": [
-                -77.89757488395001,
-                44.07067817707167
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -80.41255809838594,
-                42.10493979694033
-              ],
-              "handleIn": [
-                -79.3507042568575,
-                42.48012848093587
-              ],
-              "handleOut": [
-                -81.47441193991439,
-                41.72975111294479
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -82.95587550300633,
-                41.71406560762883
-              ],
-              "handleIn": [
-                -81.96203845624252,
-                41.608890594504885
-              ],
-              "handleOut": [
-                -83.94971254977013,
-                41.81924062075278
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -85.47279331843477,
-                42.47472512392872
-              ],
-              "handleIn": [
-                -84.69434451857474,
-                42.420200037889366
-              ],
-              "handleOut": [
-                -86.2512421182948,
-                42.529250209968076
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -86.80847562119177,
-                42.26101383002971
-              ],
-              "handleIn": [
-                -86.71730825048081,
-                42.284150639278025
-              ],
-              "handleOut": [
-                -86.83126746386952,
-                42.255229627717625
-              ],
-              "type": "smooth"
-            }
-          ]
-        }
-      ]
-    },
-    "conf:12": {
-      "confId": "conf:12",
-      "confName": "Big Sky",
-      "isManual": true,
-      "regions": [
-        {
-          "id": "auto_Big_Sky_0_0",
-          "type": "bezier",
-          "anchors": [
-            {
-              "point": [
-                -123.35499586117234,
-                38.28933096712076
-              ],
-              "handleIn": [
-                -123.51707142553558,
-                39.00382979887986
-              ],
-              "handleOut": [
-                -123.27395807899072,
-                37.93208155124121
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -121.72848218193354,
-                34.70507477631237
-              ],
-              "handleIn": [
-                -123.35356836064786,
-                35.62441552360669
-              ],
-              "handleOut": [
-                -120.10339600321925,
-                33.78573402901805
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -111.05712890137708,
-                34.00578625639297
-              ],
-              "handleIn": [
-                -111.44811755184273,
-                33.861545209238436
-              ],
-              "handleOut": [
-                -110.86163457614427,
-                34.07790677997024
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -107.81984476234801,
-                34.831678597038064
-              ],
-              "handleIn": [
-                -108.91636065597464,
-                34.20500367411359
-              ],
-              "handleOut": [
-                -106.72332886872138,
-                35.45835351996254
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -103.18359136120955,
-                40.19566989816871
-              ],
-              "handleIn": [
-                -103.23715624736916,
-                39.79158999739211
-              ],
-              "handleOut": [
-                -103.15680891812974,
-                40.397709848557014
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -103.5351763158399,
-                42.32611473434941
-              ],
-              "handleIn": [
-                -102.83101534967787,
-                41.41752742116767
-              ],
-              "handleOut": [
-                -104.23933728200193,
-                43.23470204753115
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -106.41677625579601,
-                44.415365868499514
-              ],
-              "handleIn": [
-                -105.97345278277785,
-                44.03205910128398
-              ],
-              "handleOut": [
-                -107.3034232018323,
-                45.181979402930594
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -113.35311840688911,
-                48.06443968339395
-              ],
-              "handleIn": [
-                -111.87764362420278,
-                47.64575305846488
-              ],
-              "handleOut": [
-                -114.82859318957544,
-                48.48312630832302
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -118.2312631669435,
-                48.691161994065446
-              ],
-              "handleIn": [
-                -116.46808538847438,
-                48.93368339340856
-              ],
-              "handleOut": [
-                -119.99444094541263,
-                48.448640594722335
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -123.93218507770383,
-                46.6093112873353
-              ],
-              "handleIn": [
-                -122.85052969979644,
-                47.139355569547
-              ],
-              "handleOut": [
-                -125.01384045561123,
-                46.079267005123604
-              ],
-              "type": "smooth"
-            }
-          ]
-        }
-      ]
-    },
-    "conf:big_eight": {
-      "confId": "conf:big_eight",
-      "confName": "Big Eight",
-      "isManual": true,
-      "regions": [
-        {
-          "id": "auto_Big_Eight_0_0",
-          "type": "bezier",
-          "anchors": [
-            {
-              "point": [
-                -107.81539412847144,
-                38.918093709025676
-              ],
-              "handleIn": [
-                -107.94613450108612,
-                39.969480350647814
-              ],
-              "handleOut": [
-                -107.68465375585676,
-                37.86670706740354
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -97.46145827594304,
-                35.03381929806429
-              ],
-              "handleIn": [
-                -98.23996673992876,
-                35.24674867332931
-              ],
-              "handleOut": [
-                -96.68294981195733,
-                34.82088992279927
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -93.80101225608203,
-                34.87520248621373
-              ],
-              "handleIn": [
-                -94.83325102276176,
-                34.49161608303286
-              ],
-              "handleOut": [
-                -92.7687734894023,
-                35.2587888893946
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -90.41341290162359,
-                36.23547850457776
-              ],
-              "handleIn": [
-                -91.81555665735763,
-                35.84535821609891
-              ],
-              "handleOut": [
-                -89.01126914588954,
-                36.62559879305662
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -85.38814972167772,
-                37.21592421708687
-              ],
-              "handleIn": [
-                -86.66290284271753,
-                37.00834557637238
-              ],
-              "handleOut": [
-                -84.11339660063791,
-                37.42350285780137
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -83.6195069496258,
-                38.580809561436475
-              ],
-              "handleIn": [
-                -83.95343676646014,
-                38.23716493486552
-              ],
-              "handleOut": [
-                -83.28557713279146,
-                38.92445418800743
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -83.38457082067167,
-                39.2777919765126
-              ],
-              "handleIn": [
-                -83.258810881302,
-                39.03901502706211
-              ],
-              "handleOut": [
-                -83.51033076004134,
-                39.51656892596309
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -84.37406658584385,
-                40.01347125813942
-              ],
-              "handleIn": [
-                -83.90760580143775,
-                39.994656358760885
-              ],
-              "handleOut": [
-                -84.84052737024994,
-                40.03228615751795
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -86.68478910813154,
-                39.807400653718965
-              ],
-              "handleIn": [
-                -85.70845786901207,
-                39.82849104895661
-              ],
-              "handleOut": [
-                -87.66112034725101,
-                39.78631025848132
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -90.04065135257177,
-                40.28316322734697
-              ],
-              "handleIn": [
-                -89.15583028115513,
-                40.062542073127354
-              ],
-              "handleOut": [
-                -90.92547242398841,
-                40.50378438156658
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -91.31468651984635,
-                41.38795266776785
-              ],
-              "handleIn": [
-                -90.94295675291657,
-                40.90220870557128
-              ],
-              "handleOut": [
-                -91.68641628677612,
-                41.873696629964414
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -92.86850266045676,
-                42.7948354183496
-              ],
-              "handleIn": [
-                -92.43646059049537,
-                42.39108118650781
-              ],
-              "handleOut": [
-                -93.30054473041814,
-                43.19858965019139
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -100.98008597930884,
-                42.954339888373944
-              ],
-              "handleIn": [
-                -100.01617466439353,
-                43.197548807056585
-              ],
-              "handleOut": [
-                -101.94399729422415,
-                42.711130969691304
-              ],
-              "type": "smooth"
-            },
-            {
-              "point": [
-                -107.91013168721364,
-                41.3882896856006
-              ],
-              "handleIn": [
-                -107.17887357644364,
-                42.55231551082532
-              ],
-              "handleOut": [
-                -108.64138979798363,
-                40.22426386037587
+                -87.91005173711272,
+                42.57745596367892
               ],
               "type": "smooth"
             }
@@ -3317,700 +1165,20 @@
       ]
     }
   },
-  "organizerNonFootball": [
-    {
-      "name": "Wichita State",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:5",
-      "conferenceName": "American"
-    },
-    {
-      "name": "Grand Canyon",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:8",
-      "conferenceName": "Mountain West"
-    },
-    {
-      "name": "Gonzaga",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:9",
-      "conferenceName": "Pac-12"
-    },
-    {
-      "name": "Charleston",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:13",
-      "conferenceName": "CAA"
-    },
-    {
-      "name": "Drexel",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:13",
-      "conferenceName": "CAA"
-    },
-    {
-      "name": "Hofstra",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:13",
-      "conferenceName": "CAA"
-    },
-    {
-      "name": "Northeastern",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:13",
-      "conferenceName": "CAA"
-    },
-    {
-      "name": "UNC Wilmington",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:13",
-      "conferenceName": "CAA"
-    },
-    {
-      "name": "Coppin State",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:15",
-      "conferenceName": "MEAC"
-    },
-    {
-      "name": "Maryland Eastern Shore",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:15",
-      "conferenceName": "MEAC"
-    },
-    {
-      "name": "Fairleigh Dickinson",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:17",
-      "conferenceName": "NEC"
-    },
-    {
-      "name": "Le Moyne",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:17",
-      "conferenceName": "NEC"
-    },
-    {
-      "name": "American",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:19",
-      "conferenceName": "Patriot League"
-    },
-    {
-      "name": "Boston University",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:19",
-      "conferenceName": "Patriot League"
-    },
-    {
-      "name": "Loyola (Maryland)",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:19",
-      "conferenceName": "Patriot League"
-    },
-    {
-      "name": "UNC Greensboro",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:21",
-      "conferenceName": "Southern"
-    },
-    {
-      "name": "LSU New Orleans",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:22",
-      "conferenceName": "Southland"
-    },
-    {
-      "name": "Texas A&M–Corpus Christi",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:22",
-      "conferenceName": "Southland"
-    },
-    {
-      "name": "Binghamton",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:26",
-      "conferenceName": "America East"
-    },
-    {
-      "name": "NJIT",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:26",
-      "conferenceName": "America East"
-    },
-    {
-      "name": "UMass Lowell",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:26",
-      "conferenceName": "America East"
-    },
-    {
-      "name": "UMBC",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:26",
-      "conferenceName": "America East"
-    },
-    {
-      "name": "Vermont",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:26",
-      "conferenceName": "America East"
-    },
-    {
-      "name": "George Mason",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:27",
-      "conferenceName": "Atlantic 10"
-    },
-    {
-      "name": "George Washington",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:27",
-      "conferenceName": "Atlantic 10"
-    },
-    {
-      "name": "La Salle",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:27",
-      "conferenceName": "Atlantic 10"
-    },
-    {
-      "name": "Loyola Chicago",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:27",
-      "conferenceName": "Atlantic 10"
-    },
-    {
-      "name": "Saint Joseph’s",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:27",
-      "conferenceName": "Atlantic 10"
-    },
-    {
-      "name": "Saint Louis",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:27",
-      "conferenceName": "Atlantic 10"
-    },
-    {
-      "name": "St. Bonaventure",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:27",
-      "conferenceName": "Atlantic 10"
-    },
-    {
-      "name": "VCU",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:27",
-      "conferenceName": "Atlantic 10"
-    },
-    {
-      "name": "Bellarmine",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:28",
-      "conferenceName": "ASUN"
-    },
-    {
-      "name": "Florida Gulf Coast",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:28",
-      "conferenceName": "ASUN"
-    },
-    {
-      "name": "Jacksonville",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:28",
-      "conferenceName": "ASUN"
-    },
-    {
-      "name": "Lipscomb",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:28",
-      "conferenceName": "ASUN"
-    },
-    {
-      "name": "North Florida",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:28",
-      "conferenceName": "ASUN"
-    },
-    {
-      "name": "Queens (NC)",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:28",
-      "conferenceName": "ASUN"
-    },
-    {
-      "name": "Creighton",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:29",
-      "conferenceName": "Big East"
-    },
-    {
-      "name": "DePaul",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:29",
-      "conferenceName": "Big East"
-    },
-    {
-      "name": "Marquette",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:29",
-      "conferenceName": "Big East"
-    },
-    {
-      "name": "Providence",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:29",
-      "conferenceName": "Big East"
-    },
-    {
-      "name": "Seton Hall",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:29",
-      "conferenceName": "Big East"
-    },
-    {
-      "name": "St. John’s",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:29",
-      "conferenceName": "Big East"
-    },
-    {
-      "name": "Xavier",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:29",
-      "conferenceName": "Big East"
-    },
-    {
-      "name": "High Point",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:30",
-      "conferenceName": "Big South"
-    },
-    {
-      "name": "Longwood",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:30",
-      "conferenceName": "Big South"
-    },
-    {
-      "name": "Radford",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:30",
-      "conferenceName": "Big South"
-    },
-    {
-      "name": "South Carolina Upstate",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:30",
-      "conferenceName": "Big South"
-    },
-    {
-      "name": "UNC Asheville",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:30",
-      "conferenceName": "Big South"
-    },
-    {
-      "name": "Winthrop",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:30",
-      "conferenceName": "Big South"
-    },
-    {
-      "name": "Cal State Bakersfield",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:31",
-      "conferenceName": "Big West"
-    },
-    {
-      "name": "Cal State Fullerton",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:31",
-      "conferenceName": "Big West"
-    },
-    {
-      "name": "Cal State Northridge",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:31",
-      "conferenceName": "Big West"
-    },
-    {
-      "name": "California Baptist",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:31",
-      "conferenceName": "Big West"
-    },
-    {
-      "name": "Long Beach State",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:31",
-      "conferenceName": "Big West"
-    },
-    {
-      "name": "UC Irvine",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:31",
-      "conferenceName": "Big West"
-    },
-    {
-      "name": "UC Riverside",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:31",
-      "conferenceName": "Big West"
-    },
-    {
-      "name": "UC San Diego",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:31",
-      "conferenceName": "Big West"
-    },
-    {
-      "name": "UC Santa Barbara",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:31",
-      "conferenceName": "Big West"
-    },
-    {
-      "name": "Utah Valley",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:31",
-      "conferenceName": "Big West"
-    },
-    {
-      "name": "Cleveland State",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:32",
-      "conferenceName": "Horizon League"
-    },
-    {
-      "name": "Detroit Mercy",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:32",
-      "conferenceName": "Horizon League"
-    },
-    {
-      "name": "Green Bay",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:32",
-      "conferenceName": "Horizon League"
-    },
-    {
-      "name": "IU Indy",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:32",
-      "conferenceName": "Horizon League"
-    },
-    {
-      "name": "Milwaukee",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:32",
-      "conferenceName": "Horizon League"
-    },
-    {
-      "name": "Northern Kentucky",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:32",
-      "conferenceName": "Horizon League"
-    },
-    {
-      "name": "Oakland",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:32",
-      "conferenceName": "Horizon League"
-    },
-    {
-      "name": "Purdue Fort Wayne",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:32",
-      "conferenceName": "Horizon League"
-    },
-    {
-      "name": "Wright State",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:32",
-      "conferenceName": "Horizon League"
-    },
-    {
-      "name": "Canisius",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:33",
-      "conferenceName": "Metro (MAAC)"
-    },
-    {
-      "name": "Fairfield",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:33",
-      "conferenceName": "Metro (MAAC)"
-    },
-    {
-      "name": "Iona",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:33",
-      "conferenceName": "Metro (MAAC)"
-    },
-    {
-      "name": "Manhattan",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:33",
-      "conferenceName": "Metro (MAAC)"
-    },
-    {
-      "name": "Mount St. Mary’s",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:33",
-      "conferenceName": "Metro (MAAC)"
-    },
-    {
-      "name": "Niagara",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:33",
-      "conferenceName": "Metro (MAAC)"
-    },
-    {
-      "name": "Quinnipiac",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:33",
-      "conferenceName": "Metro (MAAC)"
-    },
-    {
-      "name": "Rider",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:33",
-      "conferenceName": "Metro (MAAC)"
-    },
-    {
-      "name": "Saint Peter’s",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:33",
-      "conferenceName": "Metro (MAAC)"
-    },
-    {
-      "name": "Siena",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:33",
-      "conferenceName": "Metro (MAAC)"
-    },
-    {
-      "name": "Belmont",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:34",
-      "conferenceName": "Missouri Valley"
-    },
-    {
-      "name": "Bradley",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:34",
-      "conferenceName": "Missouri Valley"
-    },
-    {
-      "name": "Evansville",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:34",
-      "conferenceName": "Missouri Valley"
-    },
-    {
-      "name": "UIC",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:34",
-      "conferenceName": "Missouri Valley"
-    },
-    {
-      "name": "SIU Edwardsville",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:35",
-      "conferenceName": "Ohio Valley"
-    },
-    {
-      "name": "Southern Indiana",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:35",
-      "conferenceName": "Ohio Valley"
-    },
-    {
-      "name": "Kansas City",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:36",
-      "conferenceName": "Summit League"
-    },
-    {
-      "name": "Omaha",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:36",
-      "conferenceName": "Summit League"
-    },
-    {
-      "name": "Oral Roberts",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:36",
-      "conferenceName": "Summit League"
-    },
-    {
-      "name": "Little Rock",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:37",
-      "conferenceName": "United Athletic"
-    },
-    {
-      "name": "UT Arlington",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:37",
-      "conferenceName": "United Athletic"
-    },
-    {
-      "name": "Denver",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:38",
-      "conferenceName": "West Coast"
-    },
-    {
-      "name": "Loyola Marymount",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:38",
-      "conferenceName": "West Coast"
-    },
-    {
-      "name": "Pacific",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:38",
-      "conferenceName": "West Coast"
-    },
-    {
-      "name": "Pepperdine",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:38",
-      "conferenceName": "West Coast"
-    },
-    {
-      "name": "Portland",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:38",
-      "conferenceName": "West Coast"
-    },
-    {
-      "name": "Saint Mary’s",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:38",
-      "conferenceName": "West Coast"
-    },
-    {
-      "name": "San Francisco",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:38",
-      "conferenceName": "West Coast"
-    },
-    {
-      "name": "Santa Clara",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:38",
-      "conferenceName": "West Coast"
-    },
-    {
-      "name": "Seattle",
-      "status": "D1 No Football",
-      "locked": false,
-      "conferenceId": "conf:38",
-      "conferenceName": "West Coast"
-    }
-  ],
-  "organizerImportedOrder": []
+  "conferenceDisplayNames": {
+    "North Atlantic (NAC)": "North Atlantic (NAC)",
+    "ACC": "Atlantic Coast (ACC)",
+    "Big Ten": "Big Ten",
+    "SEC": "Southeastern (SEC)",
+    "Big Central": "Big Central (BCC)",
+    "Southwest (SWC)": "Southwest (SWC)",
+    "Pac-10": "Pacific-10 (Pac-10)",
+    "Eastern Athletic (EAC)": "Eastern Athletic (EAC)",
+    "Mid-American (MAC)": "Mid-American (MAC)",
+    "Mid-Central (MCC)": "Mid-Central (MCC)",
+    "Sun Belt": "Sun Belt",
+    "Gulf Coast (GCC)": "Gulf Coast (GCC)",
+    "Western Athletic (WAC)": "Western Athletic (WAC)",
+    "Mountain West": "Mountain West"
+  }
 }
