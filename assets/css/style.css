@@ -445,6 +445,32 @@ button {
   transform: translateX(3px);
 }
 
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 0.62rem 1.2rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.btn-secondary:hover {
+  background-color: var(--accent-subtle);
+  color: var(--accent-hover);
+  border-color: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+.project-card + .project-card {
+  margin-top: 2.25rem;
+}
+
 .project-status-note {
   font-size: 0.8125rem;
   color: var(--text-muted);

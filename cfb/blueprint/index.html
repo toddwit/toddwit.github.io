@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A New Blueprint for College Football — ToddWit</title>
+  <meta name="description" content="A New Blueprint for College Football: Restoring Regional Conferences, Preserving Rivalries and Creating Meaningful Championships. By ToddWit.">
+
+  <!-- Favicon (SVG) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='85' font-weight='bold' fill='%232c5d73'>t.</text></svg>">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <style>
+    .blueprint-hero {
+      padding: 3rem 0 2.25rem;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 2.5rem;
+    }
+    .blueprint-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background-color: var(--accent-subtle);
+      border: 1px solid var(--accent-border);
+      padding: 0.3rem 0.75rem;
+      border-radius: 100px;
+      margin-bottom: 1.25rem;
+    }
+    .blueprint-title {
+      font-family: var(--font-editorial);
+      font-size: clamp(2.1rem, 3.8vw, 3rem);
+      font-weight: 400;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 0.85rem;
+    }
+    .blueprint-subtitle {
+      font-family: var(--font-editorial);
+      font-size: clamp(1.2rem, 2vw, 1.45rem);
+      font-style: italic;
+      font-weight: 400;
+      line-height: 1.4;
+      color: var(--text-secondary);
+      margin-bottom: 1.25rem;
+    }
+    .blueprint-byline {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+      font-size: 0.9375rem;
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+    }
+    .blueprint-byline strong {
+      color: var(--text-primary);
+    }
+    .blueprint-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+    .btn-pdf {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      background-color: #163e69;
+      color: #ffffff;
+      padding: 0.75rem 1.4rem;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      transition: background-color var(--transition-fast), transform var(--transition-fast);
+      box-shadow: var(--shadow-sm);
+    }
+    .btn-pdf:hover {
+      background-color: #0e2a47;
+      color: #ffffff;
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-md);
+    }
+    .btn-interactive {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      background-color: var(--bg-surface);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 0.72rem 1.35rem;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      transition: all var(--transition-fast);
+    }
+    .btn-interactive:hover {
+      background-color: var(--accent-subtle);
+      color: var(--accent-hover);
+      border-color: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.25rem;
+      margin: 2rem 0;
+    }
+    .stat-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.4rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .stat-number {
+      font-family: var(--font-editorial);
+      font-size: 2.25rem;
+      font-weight: 400;
+      line-height: 1.1;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+    .stat-label {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-secondary);
+      margin-bottom: 0.3rem;
+    }
+    .stat-detail {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+    .data-table-wrap {
+      overflow-x: auto;
+      margin: 1.75rem 0;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+    }
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+      text-align: left;
+    }
+    .data-table th, .data-table td {
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .data-table th {
+      background-color: var(--bg-subtle);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-secondary);
+    }
+    .data-table tr:last-child td {
+      border-bottom: none;
+    }
+    .principles-list {
+      margin: 1.5rem 0;
+      padding-left: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .principle-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-sm);
+      padding: 1.1rem 1.35rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .principle-title {
+      font-family: var(--font-editorial);
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.4rem;
+    }
+    .principle-desc {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+      margin: 0;
+    }
+    .conf-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0 2rem;
+    }
+    .conf-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.15rem;
+      font-size: 0.875rem;
+    }
+    .conf-box-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 0.5rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .conf-box-name {
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .conf-box-tag {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+    .conf-box-members {
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+    .caveat-box {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-medium);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.25rem;
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+      margin: 2rem 0;
+    }
+    .caveat-title {
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-primary);
+      margin-bottom: 0.4rem;
+      font-size: 0.75rem;
+    }
+    .disclaimer-box {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.78125rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      border-top: 1px solid var(--border-subtle);
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="site-brand" aria-label="toddwit homepage">
+        toddwit<span class="brand-dot">.</span>
+      </a>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Navigation -->
+      <nav id="site-navigation" class="site-nav" aria-label="Primary navigation">
+        <a href="../../index.html" class="nav-link">Home</a>
+        <a href="../../index.html#projects" class="nav-link">Projects</a>
+        <a href="../" class="nav-link">Realignment Lab</a>
+        <a href="index.html" class="nav-link active" aria-current="page">Position Paper</a>
+        <a href="../../about/" class="nav-link">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container-narrow">
+
+      <!-- Blueprint Hero -->
+      <section class="blueprint-hero">
+        <span class="blueprint-tag">Position Paper · The FBS 2-7-10 Model</span>
+        <h1 class="blueprint-title">A New Blueprint for College Football</h1>
+        <p class="blueprint-subtitle">Restoring Regional Conferences, Preserving Rivalries and Creating Meaningful Championships</p>
+
+        <div class="blueprint-byline">
+          <span>By <strong>ToddWit</strong></span>
+          <span>·</span>
+          <span>Version 1.0</span>
+          <span>·</span>
+          <span>December 2026</span>
+          <span>·</span>
+          <span>11-Page Research Document</span>
+        </div>
+
+        <div class="blueprint-actions">
+          <a href="a-new-blueprint-for-college-football.pdf" class="btn-pdf" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            <span>Read the Full Paper (PDF)</span>
+          </a>
+          <a href="../?model=7x10" class="btn-interactive">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon><line x1="8" y1="2" x2="8" y2="18"></line><line x1="16" y1="6" x2="16" y2="22"></line></svg>
+            <span>Explore the Interactive Model &rarr;</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Executive Overview -->
+      <article class="prose">
+        <h2>Introduction</h2>
+        <p class="lead">
+          For generations, college football has been defined by regional conferences, traditional rivalries, and the immense importance of every regular-season game. Recent conference realignment has moved the sport away from that identity: conferences now stretch from coast to coast, traditional rivals no longer meet, and student-athletes across all sports face grueling cross-country travel demands.
+        </p>
+        <p>
+          <em>A New Blueprint for College Football</em> proposes a comprehensive organizational framework designed for the sport's future while restoring its greatest historical strengths. The model organizes <strong>140 FBS programs</strong> into <strong>14 regional conferences of 10 schools each</strong> across two competitive subdivisions: the <strong>Power 7</strong> (FBS I-A) and the <strong>Group of 7</strong> (FBS I-AA).
+        </p>
+
+        <!-- Selected Comparison Statistics -->
+        <h2>Geographic Impact at a Glance</h2>
+        <p>
+          By reorganizing member institutions around regional and historical relationships, the proposed model achieves dramatic reductions in geographic separation between conference opponents:
+        </p>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number">48.8%</div>
+            <div class="stat-label">Power 7 Separation Reduction</div>
+            <div class="stat-detail">Mean straight-line separation drops from <strong>800.0 miles</strong> in the Power 4 to <strong>409.7 miles</strong>.</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">45.1%</div>
+            <div class="stat-label">Overall FBS Separation Reduction</div>
+            <div class="stat-detail">Mean straight-line separation across all FBS pairings drops from <strong>757.3 miles</strong> to <strong>415.9 miles</strong>.</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">69.2%</div>
+            <div class="stat-label">Same-Time-Zone Games</div>
+            <div class="stat-detail">Rises from 47.6% in 2026. Games across 2+ time zones decline from 15.0% to just <strong>2.4%</strong>.</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">0</div>
+            <div class="stat-label">Power Pairings &gt; 1,500 Mi</div>
+            <div class="stat-detail">Drops from <strong>90 pairings</strong> in the 2026 Power 4 to zero. Only pairings with Hawaii exceed 1,500 mi.</div>
+          </div>
+        </div>
+
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Conference Grouping</th>
+                <th>2026 Alignment</th>
+                <th>Proposed Alignment</th>
+                <th>Reduction</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Power Conferences</strong></td>
+                <td>800.0 miles</td>
+                <td>409.7 miles</td>
+                <td><strong>48.8%</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Group Conferences</strong></td>
+                <td>697.4 miles</td>
+                <td>422.1 miles</td>
+                <td><strong>39.5%</strong></td>
+              </tr>
+              <tr>
+                <td><strong>All FBS Conferences</strong></td>
+                <td>757.3 miles</td>
+                <td>415.9 miles</td>
+                <td><strong>45.1%</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Key Principles -->
+        <h2>Key Principles of the Model</h2>
+        <ul class="principles-list">
+          <li class="principle-item">
+            <div class="principle-title">1. Ten-School Regional Conferences</div>
+            <p class="principle-desc">
+              Within a standard 12-game regular season, each school plays a complete <strong>nine-game conference schedule</strong> against every other conference member, plus three nonconference games. Every conference member plays a common schedule, and regular-season head-to-head results determine the conference champion without conference championship games.
+            </p>
+          </li>
+          <li class="principle-item">
+            <div class="principle-title">2. Restoration of Historic Conferences and Traditional Rivalries</div>
+            <p class="principle-desc">
+              The proposal restores the exact historical memberships of the <strong>Big Ten (1953–1992)</strong>, <strong>SEC (1966–1991)</strong>, and <strong>Pac-10 (1978–2010)</strong>; re-establishes the <strong>Southwest Conference (SWC)</strong> and <strong>Big Eight</strong>; revives the 50-year historic core of the <strong>ACC</strong>; and establishes the <strong>Eastern Athletic Conference (EAC)</strong> uniting traditional Eastern independents and former Big East rivals.
+            </p>
+          </li>
+          <li class="principle-item">
+            <div class="principle-title">3. Student-Athlete Well-Being Across All Sports</div>
+            <p class="principle-desc">
+              Football realignment has placed immense strain on non-revenue sports whose teams travel mid-week during classes. Regional conferences slash travel time, reduce missed class days, and dramatically lower travel budgets for athletic departments across all athletic programs.
+            </p>
+          </li>
+          <li class="principle-item">
+            <div class="principle-title">4. Two Competitive Subdivisions (FBS I-A &amp; FBS I-AA)</div>
+            <p class="principle-desc">
+              Recognizing significant, measurable differences in institutional scale, athletic revenues, stadium capacities (median 60,900 vs. 28,500), and home attendance (median 53,536 vs. 17,690), the model organizes 70 schools into the Power 7 (FBS I-A) and 70 schools into the Group of 7 (FBS I-AA).
+            </p>
+          </li>
+          <li class="principle-item">
+            <div class="principle-title">5. Meaningful National Championships for Every Conference</div>
+            <p class="principle-desc">
+              Each subdivision conducts an independent <strong>16-team national championship playoff</strong>: 7 automatic bids to conference champions, 9 at-large bids, and 1st-round home games for all conference champions. No byes. Every conference champion earns a guaranteed path to a national title, preserving the integrity of the regular season.
+            </p>
+          </li>
+        </ul>
+
+        <!-- Conference Summary -->
+        <h2>The 14 Conferences</h2>
+
+        <h3 style="margin-top:1.5rem">Power 7 (FBS I-A · 70 Schools)</h3>
+        <div class="conf-grid">
+          <div class="conf-box">
+            <div class="conf-box-header">
+              <span class="conf-box-name">Eastern Athletic (EAC)</span>
+              <span class="conf-box-tag">10 schools</span>
+            </div>
+            <div class="conf-box-members">Boston College, Miami, Notre Dame*, Penn State, Pittsburgh, Rutgers, Syracuse, UCF, Virginia Tech, West Virginia</div>
+          </div>
+          <div class="conf-box">
+            <div class="conf-box-header">
+              <span class="conf-box-name">Atlantic Coast (ACC)</span>
+              <span class="conf-box-tag">10 schools</span>
+            </div>
+            <div class="conf-box-members">Clemson, Duke, Florida State, Georgia Tech, Maryland, NC State, North Carolina, South Carolina, Virginia, Wake Forest</div>
+          </div>
+          <div class="conf-box">
+            <div class="conf-box-header">
+              <span class="conf-box-name">Big Ten</span>
+              <span class="conf-box-tag">10 schools</span>
+            </div>
+            <div class="conf-box-members">Illinois, Indiana, Iowa, Michigan, Michigan State, Minnesota, Northwestern, Ohio State, Purdue, Wisconsin</div>
+          </div>
+          <div class="conf-box">
+            <div class="conf-box-header">
+              <span class="conf-box-name">Southeastern (SEC)</span>
+              <span class="conf-box-tag">10 schools</span>
+            </div>
+            <div class="conf-box-members">Alabama, Auburn, Florida, Georgia, Kentucky, LSU, Mississippi State, Ole Miss, Tennessee, Vanderbilt</div>
+          </div>
+          <div class="conf-box">
+            <div class="conf-box-header">
+              <span class="conf-box-name">Big Eight</span>
+              <span class="conf-box-tag">10 schools</span>
+            </div>
+            <div class="conf-box-members">BYU, Cincinnati, Colorado, Iowa State, Kansas, Kansas State, Louisville, Missouri, Nebraska, Utah</div>
+          </div>
+          <div class="conf-box">
+            <div class="conf-box-header">
+              <span class="conf-box-name">Southwest (SWC)</span>
+              <span class="conf-box-tag">10 schools</span>
+            </div>
+            <div class="conf-box-members">Arkansas, Baylor, Houston, Oklahoma, Oklahoma State, SMU, TCU, Texas, Texas A&amp;M, Texas Tech</div>
+          </div>
+          <div class="conf-box">
+            <div class="conf-box-header">
+              <span class="conf-box-name">Pacific-10 (Pac-10)</span>
+              <span class="conf-box-tag">10 schools</span>
+            </div>
+            <div class="conf-box-members">Arizona, Arizona State, California, Oregon, Oregon State, Stanford, UCLA, USC, Washington, Washington State</div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:1.5rem">Group of 7 (FBS I-AA · 70 Schools)</h3>
+        <div class="conf-grid">
+          <div class="conf-box">
+            <div class="conf-box-header">
+              <span class="conf-box-name">Colonial (CC)</span>
+              <span class="conf-box-tag">10 schools</span>
+            </div>
+            <div class="conf-box-members">Army, Buffalo, Delaware, East Carolina, James Madison, Navy, Old Dominion, Temple, UConn, UMass</div>
+          </div>
+          <div class="conf-box">
+            <div class="conf-box-header">
+              <span class="conf-box-name">Mid-American (MAC)</span>
+              <span class="conf-box-tag">10 schools</span>
+            </div>
+            <div class="conf-box-members">Akron, Ball State, Bowling Green, Central Michigan, Eastern Michigan, Kent State, Miami (OH), Ohio, Toledo, Western Michigan</div>
+          </div>
+          <div class="conf-box">
+            <div class="conf-box-header">
+              <span class="conf-box-name">Mid-Central (MCC)</span>
+              <span class="conf-box-tag">10 schools</span>
+            </div>
+            <div class="conf-box-members">Appalachian State, Charlotte, Eastern Kentucky†, Liberty, Marshall, Memphis, Middle Tennessee, Missouri State, Northern Illinois, Western Kentucky</div>
+          </div>
+          <div class="conf-box">
+            <div class="conf-box-header">
+              <span class="conf-box-name">Sun Belt</span>
+              <span class="conf-box-tag">10 schools</span>
+            </div>
+            <div class="conf-box-members">Coastal Carolina, FIU, Florida Atlantic, Georgia Southern, Georgia State, Jacksonville State, Kennesaw State, South Florida, Troy, UAB</div>
+          </div>
+          <div class="conf-box">
+            <div class="conf-box-header">
+              <span class="conf-box-name">Gulf Coast (GCC)</span>
+              <span class="conf-box-tag">10 schools</span>
+            </div>
+            <div class="conf-box-members">Arkansas State, Louisiana, Louisiana Tech, North Texas, Rice, South Alabama, Southern Miss, Tulane, Tulsa, ULM</div>
+          </div>
+          <div class="conf-box">
+            <div class="conf-box-header">
+              <span class="conf-box-name">Western Athletic (WAC)</span>
+              <span class="conf-box-tag">10 schools</span>
+            </div>
+            <div class="conf-box-members">Air Force, Colorado State, New Mexico, North Dakota State, Sam Houston, Tarleton State†, Texas State, UTEP, UTSA, Wyoming</div>
+          </div>
+          <div class="conf-box">
+            <div class="conf-box-header">
+              <span class="conf-box-name">Mountain West</span>
+              <span class="conf-box-tag">10 schools</span>
+            </div>
+            <div class="conf-box-members">Boise State, Fresno State, Hawaii, Nevada, New Mexico State, Sacramento State, San Diego State, San Jose State, UNLV, Utah State</div>
+          </div>
+        </div>
+
+        <p style="font-size:0.875rem;color:var(--text-muted);margin-top:-0.5rem">
+          * Notre Dame optional football independence accommodation described in Section 6 of the paper.<br>
+          † Proposed additions from FCS: Eastern Kentucky (to Mid-Central) and Tarleton State (to Western Athletic).
+        </p>
+
+        <!-- Research Caveats & Methodology -->
+        <div class="caveat-box">
+          <div class="caveat-title">Research Notes &amp; Methodology Caveats</div>
+          <p style="margin-bottom:0.5rem">
+            Distances are calculated as great-circle distances using the Haversine formula (Earth radius: 3,958.756 miles) between stadium coordinates, serving as geographic proxies rather than team travel mileage. Unique in-conference pairings receive equal weight. Stored stadium coordinates and baseline memberships have not been individually authenticated against external records.
+          </p>
+          <p style="margin-bottom:0.5rem">
+            Stadium capacity figures are derived from a 2026 stadium compilation supplemented by official university records and remain under ongoing review. Regular-season attendance figures reflect 2023 home games compiled from D1.ticker and official school records. Financial comparisons are calculated from FY2023 Knight-Newhouse institution-level exports.
+          </p>
+          <p style="margin:0">
+            December 2026 · Version 1.0. Full data references, conference chronologies, and institutional audits are documented in Appendix C of the position paper and within the supporting research archives.
+          </p>
+        </div>
+
+        <!-- Closing CTA -->
+        <div style="margin:2.5rem 0;padding:2rem;background:var(--bg-surface);border:1px solid var(--border-subtle);border-radius:var(--radius-md);text-align:center">
+          <h3 style="font-family:var(--font-editorial);font-size:1.5rem;font-weight:400;margin-bottom:0.75rem">Explore the Complete Model</h3>
+          <p style="color:var(--text-secondary);max-width:540px;margin:0 auto 1.5rem;font-size:0.9375rem">
+            Read the full 11-page paper with enlarged conference footprint maps, or load the model directly in the interactive Realignment Lab to analyze geographic distances, time zones, and matchups.
+          </p>
+          <div style="display:flex;justify-content:center;gap:1rem;flex-wrap:wrap">
+            <a href="a-new-blueprint-for-college-football.pdf" class="btn-pdf" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+              <span>Download Full Paper (PDF)</span>
+            </a>
+            <a href="../?model=7x10" class="btn-interactive">
+              <span>Launch Interactive Model &rarr;</span>
+            </a>
+          </div>
+        </div>
+
+      </article>
+
+      <!-- Independent Project Disclaimer -->
+      <footer class="disclaimer-box">
+        <p style="margin:0">
+          The College Football Realignment Lab is an independent, unofficial research and fan project. It is not affiliated with, sponsored by, or endorsed by the NCAA, any athletic conference, or any university. Institutional names, logos, and trademarks belong to their respective owners and are displayed for identification, commentary, and analytical purposes.
+        </p>
+      </footer>
+
+    </div>
+  </main>
+
+  <!-- Simple Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand-wrap">
+          <a href="../../index.html" class="footer-brand">toddwit<span class="brand-dot">.</span></a>
+          <p class="footer-tagline">Projects, ideas &amp; curiosities.</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="../../index.html" class="footer-link">Home</a>
+          <a href="../../index.html#projects" class="footer-link">Projects</a>
+          <a href="../" class="footer-link">Realignment Lab</a>
+          <a href="index.html" class="footer-link">Position Paper</a>
+          <a href="../../about/" class="footer-link">About</a>
+        </nav>
+      </div>
+
+      <div class="footer-copyright">
+        <span>&copy; <span id="year">2026</span> toddwit. All rights reserved.</span>
+        <span>A New Blueprint for College Football · By ToddWit</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Vanilla JavaScript -->
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

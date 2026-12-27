@@ -3,9 +3,9 @@
   "version": 1,
   "name": "The FBS 2-7-10 Model",
   "shortTitle": "FBS 2-7-10 Model",
-  "subtitle": "2 Subdivisions · 7 Conferences per Subdivision · 10 Schools per Conference",
+  "subtitle": "2 Subdivisions \u00b7 7 Conferences per Subdivision \u00b7 10 Schools per Conference",
   "description": "A proposed FBS college football realignment featuring two 70-school subdivisions (FBS I-A and FBS I-AA), each comprising seven 10-school regional conferences (140 schools total). The model restores regional conference identities, preserves traditional rivalries, balances nine-game annual conference schedules, eliminates conference championship games, and establishes independent 16-team national championship playoffs for each subdivision.",
-  "publishedDate": "December 21, 2026",
+  "publishedDate": "December 23, 2026",
   "scope": "FBS",
   "classificationLabels": {
     "Power": "FBS I-A",
@@ -14,182 +14,185 @@
   },
   "addedSchools": [],
   "assignments": {
-    "Boston College": "North Atlantic (NAC)",
-    "California": "Pac-10",
+    "Boston College": "Eastern Athletic (EAC)",
+    "Miami": "Eastern Athletic (EAC)",
+    "Notre Dame": "Eastern Athletic (EAC)",
+    "Penn State": "Eastern Athletic (EAC)",
+    "Pittsburgh": "Eastern Athletic (EAC)",
+    "Rutgers": "Eastern Athletic (EAC)",
+    "Syracuse": "Eastern Athletic (EAC)",
+    "UCF": "Eastern Athletic (EAC)",
+    "Virginia Tech": "Eastern Athletic (EAC)",
+    "West Virginia": "Eastern Athletic (EAC)",
     "Clemson": "ACC",
     "Duke": "ACC",
     "Florida State": "ACC",
     "Georgia Tech": "ACC",
-    "Louisville": "Big Central",
-    "Miami": "ACC",
+    "Maryland": "ACC",
     "NC State": "ACC",
     "North Carolina": "ACC",
-    "Pittsburgh": "North Atlantic (NAC)",
-    "SMU": "Southwest (SWC)",
-    "Stanford": "Pac-10",
-    "Syracuse": "North Atlantic (NAC)",
-    "Virginia": "North Atlantic (NAC)",
-    "Virginia Tech": "North Atlantic (NAC)",
+    "South Carolina": "ACC",
+    "Virginia": "ACC",
     "Wake Forest": "ACC",
-    "Army": "Eastern Athletic (EAC)",
-    "Charlotte": "Mid-Central (MCC)",
-    "East Carolina": "Eastern Athletic (EAC)",
-    "Florida Atlantic": "Sun Belt",
-    "Memphis": "Gulf Coast (GCC)",
-    "Navy": "Eastern Athletic (EAC)",
-    "North Texas": "Western Athletic (WAC)",
-    "Rice": "Gulf Coast (GCC)",
-    "South Florida": "Sun Belt",
-    "Temple": "Eastern Athletic (EAC)",
-    "Tulane": "Gulf Coast (GCC)",
-    "Tulsa": "Western Athletic (WAC)",
-    "UAB": "Sun Belt",
-    "UTSA": "Western Athletic (WAC)",
-    "Arizona": "Pac-10",
-    "Arizona State": "Pac-10",
-    "BYU": "Big Central",
-    "Baylor": "Southwest (SWC)",
-    "Cincinnati": "Big Central",
-    "Colorado": "Big Central",
-    "Houston": "Southwest (SWC)",
-    "Iowa State": "Big Central",
-    "Kansas": "Big Central",
-    "Kansas State": "Big Central",
-    "Oklahoma State": "Southwest (SWC)",
-    "TCU": "Southwest (SWC)",
-    "Texas Tech": "Southwest (SWC)",
-    "UCF": "ACC",
-    "Utah": "Big Central",
-    "West Virginia": "North Atlantic (NAC)",
     "Illinois": "Big Ten",
     "Indiana": "Big Ten",
     "Iowa": "Big Ten",
-    "Maryland": "North Atlantic (NAC)",
     "Michigan": "Big Ten",
     "Michigan State": "Big Ten",
     "Minnesota": "Big Ten",
-    "Nebraska": "Big Central",
     "Northwestern": "Big Ten",
     "Ohio State": "Big Ten",
-    "Oregon": "Pac-10",
-    "Penn State": "North Atlantic (NAC)",
     "Purdue": "Big Ten",
-    "Rutgers": "North Atlantic (NAC)",
-    "UCLA": "Pac-10",
-    "USC": "Pac-10",
-    "Washington": "Pac-10",
     "Wisconsin": "Big Ten",
-    "Delaware": "Eastern Athletic (EAC)",
-    "FIU": "Sun Belt",
-    "Jacksonville State": "Sun Belt",
-    "Kennesaw State": "Sun Belt",
-    "Liberty": "Eastern Athletic (EAC)",
-    "Middle Tennessee": "Mid-Central (MCC)",
-    "Missouri State": "Gulf Coast (GCC)",
-    "New Mexico State": "Mountain West",
-    "Sam Houston": "Western Athletic (WAC)",
-    "Western Kentucky": "Mid-Central (MCC)",
-    "Notre Dame": "North Atlantic (NAC)",
-    "UConn": "Eastern Athletic (EAC)",
-    "Akron": "Mid-American (MAC)",
-    "Ball State": "Mid-Central (MCC)",
-    "Bowling Green": "Mid-American (MAC)",
-    "Buffalo": "Mid-American (MAC)",
-    "Central Michigan": "Mid-American (MAC)",
-    "Eastern Michigan": "Mid-American (MAC)",
-    "Kent State": "Mid-American (MAC)",
-    "Miami (OH)": "Mid-Central (MCC)",
-    "Ohio": "Mid-Central (MCC)",
-    "Sacramento State": "Mountain West",
-    "Toledo": "Mid-American (MAC)",
-    "UMass": "Eastern Athletic (EAC)",
-    "Western Michigan": "Mid-American (MAC)",
-    "Air Force": "Western Athletic (WAC)",
-    "Hawaii": "Mountain West",
-    "Nevada": "Mountain West",
-    "New Mexico": "Western Athletic (WAC)",
-    "North Dakota State": "Mid-American (MAC)",
-    "Northern Illinois": "Mid-American (MAC)",
-    "San Jose State": "Mountain West",
-    "UNLV": "Mountain West",
-    "UTEP": "Western Athletic (WAC)",
-    "Wyoming": "Western Athletic (WAC)",
-    "Boise State": "Mountain West",
-    "Colorado State": "Western Athletic (WAC)",
-    "Fresno State": "Mountain West",
-    "Oregon State": "Pac-10",
-    "San Diego State": "Mountain West",
-    "Texas State": "Western Athletic (WAC)",
-    "Utah State": "Mountain West",
-    "Washington State": "Pac-10",
     "Alabama": "SEC",
-    "Arkansas": "Southwest (SWC)",
     "Auburn": "SEC",
     "Florida": "SEC",
     "Georgia": "SEC",
     "Kentucky": "SEC",
     "LSU": "SEC",
     "Mississippi State": "SEC",
-    "Missouri": "Big Central",
-    "Oklahoma": "Southwest (SWC)",
     "Ole Miss": "SEC",
-    "South Carolina": "ACC",
     "Tennessee": "SEC",
+    "Vanderbilt": "SEC",
+    "BYU": "Big Eight",
+    "Cincinnati": "Big Eight",
+    "Colorado": "Big Eight",
+    "Iowa State": "Big Eight",
+    "Kansas": "Big Eight",
+    "Kansas State": "Big Eight",
+    "Louisville": "Big Eight",
+    "Missouri": "Big Eight",
+    "Nebraska": "Big Eight",
+    "Utah": "Big Eight",
+    "Arkansas": "Southwest (SWC)",
+    "Baylor": "Southwest (SWC)",
+    "Houston": "Southwest (SWC)",
+    "Oklahoma": "Southwest (SWC)",
+    "Oklahoma State": "Southwest (SWC)",
+    "SMU": "Southwest (SWC)",
+    "TCU": "Southwest (SWC)",
     "Texas": "Southwest (SWC)",
     "Texas A&M": "Southwest (SWC)",
-    "Vanderbilt": "SEC",
+    "Texas Tech": "Southwest (SWC)",
+    "Arizona": "Pac-10",
+    "Arizona State": "Pac-10",
+    "California": "Pac-10",
+    "Oregon": "Pac-10",
+    "Oregon State": "Pac-10",
+    "Stanford": "Pac-10",
+    "UCLA": "Pac-10",
+    "USC": "Pac-10",
+    "Washington": "Pac-10",
+    "Washington State": "Pac-10",
+    "Army": "Colonial (CC)",
+    "Buffalo": "Colonial (CC)",
+    "Delaware": "Colonial (CC)",
+    "East Carolina": "Colonial (CC)",
+    "James Madison": "Colonial (CC)",
+    "Navy": "Colonial (CC)",
+    "Old Dominion": "Colonial (CC)",
+    "Temple": "Colonial (CC)",
+    "UConn": "Colonial (CC)",
+    "UMass": "Colonial (CC)",
+    "Akron": "Mid-American (MAC)",
+    "Ball State": "Mid-American (MAC)",
+    "Bowling Green": "Mid-American (MAC)",
+    "Central Michigan": "Mid-American (MAC)",
+    "Eastern Michigan": "Mid-American (MAC)",
+    "Kent State": "Mid-American (MAC)",
+    "Miami (OH)": "Mid-American (MAC)",
+    "Ohio": "Mid-American (MAC)",
+    "Toledo": "Mid-American (MAC)",
+    "Western Michigan": "Mid-American (MAC)",
     "Appalachian State": "Mid-Central (MCC)",
-    "Arkansas State": "Gulf Coast (GCC)",
+    "Charlotte": "Mid-Central (MCC)",
+    "Eastern Kentucky": "Mid-Central (MCC)",
+    "Liberty": "Mid-Central (MCC)",
+    "Marshall": "Mid-Central (MCC)",
+    "Memphis": "Mid-Central (MCC)",
+    "Middle Tennessee": "Mid-Central (MCC)",
+    "Missouri State": "Mid-Central (MCC)",
+    "Northern Illinois": "Mid-Central (MCC)",
+    "Western Kentucky": "Mid-Central (MCC)",
     "Coastal Carolina": "Sun Belt",
+    "FIU": "Sun Belt",
+    "Florida Atlantic": "Sun Belt",
     "Georgia Southern": "Sun Belt",
     "Georgia State": "Sun Belt",
-    "James Madison": "Eastern Athletic (EAC)",
+    "Jacksonville State": "Sun Belt",
+    "Kennesaw State": "Sun Belt",
+    "South Florida": "Sun Belt",
+    "Troy": "Sun Belt",
+    "UAB": "Sun Belt",
+    "Arkansas State": "Gulf Coast (GCC)",
     "Louisiana": "Gulf Coast (GCC)",
     "Louisiana Tech": "Gulf Coast (GCC)",
-    "Marshall": "Mid-Central (MCC)",
-    "Old Dominion": "Eastern Athletic (EAC)",
+    "North Texas": "Gulf Coast (GCC)",
+    "Rice": "Gulf Coast (GCC)",
     "South Alabama": "Gulf Coast (GCC)",
     "Southern Miss": "Gulf Coast (GCC)",
-    "Troy": "Sun Belt",
+    "Tulane": "Gulf Coast (GCC)",
+    "Tulsa": "Gulf Coast (GCC)",
     "ULM": "Gulf Coast (GCC)",
-    "Chattanooga": "Mid-Central (MCC)",
-    "Eastern Kentucky": "Mid-Central (MCC)"
+    "Air Force": "Western Athletic (WAC)",
+    "Colorado State": "Western Athletic (WAC)",
+    "New Mexico": "Western Athletic (WAC)",
+    "North Dakota State": "Western Athletic (WAC)",
+    "Sam Houston": "Western Athletic (WAC)",
+    "Tarleton State": "Western Athletic (WAC)",
+    "Texas State": "Western Athletic (WAC)",
+    "UTEP": "Western Athletic (WAC)",
+    "UTSA": "Western Athletic (WAC)",
+    "Wyoming": "Western Athletic (WAC)",
+    "Boise State": "Mountain West",
+    "Fresno State": "Mountain West",
+    "Hawaii": "Mountain West",
+    "Nevada": "Mountain West",
+    "New Mexico State": "Mountain West",
+    "Sacramento State": "Mountain West",
+    "San Diego State": "Mountain West",
+    "San Jose State": "Mountain West",
+    "UNLV": "Mountain West",
+    "Utah State": "Mountain West"
   },
   "customConfs": [
-    "North Atlantic (NAC)",
+    "Eastern Athletic (EAC)",
     "ACC",
     "Big Ten",
     "SEC",
-    "Big Central",
+    "Big Eight",
     "Southwest (SWC)",
     "Pac-10",
-    "Eastern Athletic (EAC)",
+    "Colonial (CC)",
+    "Mid-American (MAC)",
     "Mid-Central (MCC)",
     "Sun Belt",
     "Gulf Coast (GCC)",
     "Western Athletic (WAC)",
-    "Mountain West",
-    "Mid-American (MAC)"
+    "Mountain West"
   ],
   "conferenceGroups": {
-    "North Atlantic (NAC)": "Power",
+    "Eastern Athletic (EAC)": "Power",
     "ACC": "Power",
     "Big Ten": "Power",
     "SEC": "Power",
-    "Big Central": "Power",
+    "Big Eight": "Power",
     "Southwest (SWC)": "Power",
     "Pac-10": "Power",
-    "Eastern Athletic (EAC)": "Group",
+    "Atlantic Coast (ACC)": "Power",
+    "Southeastern (SEC)": "Power",
+    "Big Eight (B8)": "Power",
+    "Pacific-10 (Pac-10)": "Power",
+    "Colonial (CC)": "Group",
+    "Mid-American (MAC)": "Group",
     "Mid-Central (MCC)": "Group",
     "Sun Belt": "Group",
     "Gulf Coast (GCC)": "Group",
     "Western Athletic (WAC)": "Group",
     "Mountain West": "Group",
-    "Mid-American (MAC)": "Group",
-    "Atlantic Coast (ACC)": "Power",
-    "Southeastern (SEC)": "Power",
-    "Big Central (BCC)": "Power",
-    "Pacific-10 (Pac-10)": "Power"
+    "Colonial Conference (CC)": "Group",
+    "Sun Belt (SBC)": "Group",
+    "Mountain West (MWC)": "Group"
   },
   "removedConfs": [
     "NEW PAC-12",
@@ -222,42 +225,33 @@
   "hiddenConfs": [],
   "colorOverrides": {
     "Pac-10": "#8055C7",
+    "Pacific-10 (Pac-10)": "#8055C7",
     "Mountain West": "#B29AE8",
-    "Eastern Athletic (EAC)": "#174B9B",
+    "Mountain West (MWC)": "#B29AE8",
+    "Eastern Athletic (EAC)": "#E53935",
+    "Colonial (CC)": "#174B9B",
+    "Colonial Conference (CC)": "#174B9B",
     "Gulf Coast (GCC)": "#00C5DF",
     "Mid-American (MAC)": "#239447",
     "Western Athletic (WAC)": "#DA65B5",
     "Mid-Central (MCC)": "#606870",
     "Sun Belt": "#9C841C",
-    "Big Central": "#A66B42",
+    "Sun Belt (SBC)": "#9C841C",
     "Big Eight": "#A66B42",
+    "Big Eight (B8)": "#A66B42",
+    "Big Central": "#A66B42",
+    "Big Central (BCC)": "#A66B42",
     "ACC": "#F28E2B",
+    "Atlantic Coast (ACC)": "#F28E2B",
     "SEC": "#E5B700",
+    "Southeastern (SEC)": "#E5B700",
     "North Atlantic (NAC)": "#E53935",
     "Southwest (SWC)": "#159D91",
-    "Big Ten": "#3498DB",
-    "Big Sky": "#00735B",
-    "CAA": "#8C173B",
-    "FCS Independents": "#C7C5CA",
-    "Ivy League": "#A5D7B5",
-    "MEAC": "#BA3983",
-    "MVFC": "#ED9FAD",
-    "NEC": "#708CB0",
-    "OVC": "#C5A47E",
-    "Patriot League": "#4D315F",
-    "Pioneer": "#9A503D",
-    "Southern": "#817CBB",
-    "Southland": "#A9CF39",
-    "SWAC": "#ED694C",
-    "UAC": "#3F4349",
-    "Atlantic Coast (ACC)": "#F28E2B",
-    "Southeastern (SEC)": "#E5B700",
-    "Big Central (BCC)": "#A66B42",
-    "Pacific-10 (Pac-10)": "#8055C7"
+    "Big Ten": "#3498DB"
   },
   "conferenceOrder": {
     "Power": [
-      "conf:north_atlantic_nac",
+      "conf:eastern_athletic_eac",
       "conf:1",
       "conf:3",
       "conf:4",
@@ -266,7 +260,7 @@
       "custom:1794452603532"
     ],
     "Group": [
-      "conf:eastern_athletic_eac",
+      "conf:colonial_cc",
       "conf:mid_american_mac",
       "conf:mid_central_mcc",
       "conf:10",
@@ -456,7 +450,7 @@
     },
     "conf:big_eight": {
       "confId": "conf:big_eight",
-      "confName": "Big Central",
+      "confName": "Big Eight",
       "isManual": true,
       "regions": [
         {
@@ -913,117 +907,282 @@
         }
       ]
     },
-    "conf:1": {
-      "confId": "conf:1",
-      "confName": "ACC",
+    "conf:eastern_athletic_eac": {
+      "confId": "conf:eastern_athletic_eac",
+      "confName": "Eastern Athletic (EAC)",
       "isManual": true,
       "regions": [
         {
-          "id": "auto_ACC_0_0",
+          "id": "eac_manual_mainland",
           "type": "bezier",
           "anchors": [
             {
               "point": [
-                -83.17971524859959,
-                27.766245803893014
+                -87.7,
+                41.7
               ],
               "handleIn": [
-                -83.82197286513768,
-                28.59301966558546
+                -87.6,
+                41.52
               ],
               "handleOut": [
-                -82.50258248733557,
-                26.894577405585245
+                -87.89,
+                42.04
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -80.7735927000717,
-                25.209196689487186
+                -86.70408054557386,
+                43.35713822211053
               ],
               "handleIn": [
-                -81.703058470188,
-                25.32902980630831
+                -87.25408054557386,
+                42.80713822211053
               ],
               "handleOut": [
-                -80.23614210224135,
-                25.139904863638314
+                -85.76408054557385,
+                44.30713822211053
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -79.36116515427574,
-                25.54789550264997
+                -81.5,
+                44.1
               ],
               "handleIn": [
-                -79.90049041301248,
-                25.27375962816206
+                -82.92,
+                44.22
               ],
               "handleOut": [
-                -78.32893778093094,
-                26.072570638995394
+                -79.96,
+                43.97
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -76.70934866654582,
-                34.51205918473098
+                -75.8,
+                44.4
               ],
               "handleIn": [
-                -76.21539607053249,
-                31.805594850882652
+                -77.69,
+                44.05
               ],
               "handleOut": [
-                -77.20330126255915,
-                37.218523518579296
+                -74.78999999999999,
+                44.59
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -81.2158684460325,
-                36.75946382360216
+                -69.78527034188478,
+                43.83452678223684
               ],
               "handleIn": [
-                -80.30474816498426,
-                36.898427974388696
+                -71.33777034188478,
+                44.638276782236844
               ],
               "handleOut": [
-                -82.12698872708073,
-                36.62049967281562
+                -68.23277034188479,
+                43.03077678223684
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -85.47337755303327,
-                33.89527433526542
+                -68.5,
+                41.2
               ],
               "handleIn": [
-                -84.59905954607241,
-                35.519297726306284
+                -68.58,
+                41.375
               ],
               "handleOut": [
-                -86.34769555999414,
-                32.271250944224555
+                -67.97,
+                40.03
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -84.7264356920989,
-                29.80251790576445
+                -71.8,
+                36.8
               ],
               "handleIn": [
-                -84.87202399600388,
-                30.068601882244554
+                -70.44,
+                37.97
               ],
               "handleOut": [
-                -84.21223429308756,
-                28.862739439426424
+                -73.19,
+                35.61
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -75.5,
+                32.5
+              ],
+              "handleIn": [
+                -74.54,
+                33.67
+              ],
+              "handleOut": [
+                -76.39,
+                31.42
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -77.8711357838523,
+                28.14950321154457
+              ],
+              "handleIn": [
+                -77.44113578385229,
+                29.27950321154457
+              ],
+              "handleOut": [
+                -78.17113578385229,
+                27.389503211544568
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -78.70610272618833,
+                25.562265014427492
+              ],
+              "handleIn": [
+                -78.36610272618833,
+                26.232265014427494
+              ],
+              "handleOut": [
+                -78.94610272618833,
+                25.092265014427493
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -80.3,
+                24.8
+              ],
+              "handleIn": [
+                -80,
+                24.74
+              ],
+              "handleOut": [
+                -80.55,
+                24.85
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -81.43064905040993,
+                25.64152637306577
+              ],
+              "handleIn": [
+                -81.09064905040992,
+                25.44152637306577
+              ],
+              "handleOut": [
+                -82.13064905040993,
+                26.06152637306577
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -82.6,
+                28.5
+              ],
+              "handleIn": [
+                -82.39,
+                27.5
+              ],
+              "handleOut": [
+                -82.82,
+                29.57
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -83.4,
+                32.2
+              ],
+              "handleIn": [
+                -83.25,
+                31.3
+              ],
+              "handleOut": [
+                -83.5,
+                32.81
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -83.6,
+                34.2
+              ],
+              "handleIn": [
+                -83.67,
+                33.56
+              ],
+              "handleOut": [
+                -83.5,
+                35.09
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -83.4960457113117,
+                37.61423141542417
+              ],
+              "handleIn": [
+                -83.3360457113117,
+                36.77423141542417
+              ],
+              "handleOut": [
+                -83.6360457113117,
+                38.39423141542417
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -85,
+                39.8
+              ],
+              "handleIn": [
+                -84.05,
+                39.43
+              ],
+              "handleOut": [
+                -85.87,
+                40.13
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -87.4,
+                41
+              ],
+              "handleIn": [
+                -87.3,
+                40.54
+              ],
+              "handleOut": [
+                -87.44,
+                41.21
               ],
               "type": "smooth"
             }
@@ -1031,132 +1190,192 @@
         }
       ]
     },
-    "conf:north_atlantic_nac": {
-      "confId": "conf:north_atlantic_nac",
-      "confName": "North Atlantic (NAC)",
+    "conf:western_athletic_wac": {
+      "confId": "conf:western_athletic_wac",
+      "confName": "Western Athletic (WAC)",
       "isManual": true,
       "regions": [
         {
-          "id": "auto_North_Atlantic_NAC__0_0",
+          "id": "wac_manual_mainland",
           "type": "bezier",
           "anchors": [
             {
               "point": [
-                -87.89666501147084,
-                41.78342978781705
+                -96.8,
+                48.2
               ],
               "handleIn": [
-                -87.82841295017298,
-                41.91421836641808
+                -97.55,
+                48.69
               ],
               "handleOut": [
-                -88.370476413943,
-                40.87548475764641
+                -96.13,
+                47.76
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -85.59754557158972,
-                39.0395088460735
+                -94.8,
+                45.8
               ],
               "handleIn": [
-                -87.14727900608568,
-                40.13886458545138
+                -95.26,
+                46.64
               ],
               "handleOut": [
-                -84.04781213709374,
-                37.940153106695625
+                -94.24,
+                44.78
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -80.34052939737347,
-                36.19417240024003
+                -94.2,
+                41.5
               ],
               "handleIn": [
-                -81.87042983382257,
-                36.25420427893959
+                -94.18,
+                42.8
               ],
               "handleOut": [
-                -78.50222534168887,
-                36.12203904864761
+                -94.22,
+                39.92
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -73.29188870989478,
-                38.79774120618702
+                -94.2,
+                35.5
               ],
               "handleIn": [
-                -75.72732602291957,
-                37.58235860790594
+                -94.38,
+                37.14
               ],
               "handleOut": [
-                -70.85645139687,
-                40.013123804468094
+                -94.05,
+                34.08
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -69.43852130645904,
-                42.65787313674462
+                -94.2,
+                30.8
               ],
               "handleIn": [
-                -68.42181227896671,
-                41.266982229280536
+                -93.59,
+                31.89
               ],
               "handleOut": [
-                -70.13490631683005,
-                43.61055040509574
+                -94.73,
+                29.84
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -78.63721938493264,
-                44.28143844970393
+                -97.2,
+                28.5
               ],
               "handleIn": [
-                -76.18303650642724,
-                44.39039594952266
+                -96.24,
+                28.61
               ],
               "handleOut": [
-                -81.09140226343801,
-                44.1724809498852
+                -98.09,
+                28.4
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -84.479307531079,
-                43.7001831631945
+                -100.5,
+                28.8
               ],
               "handleIn": [
-                -83.46089438739445,
-                43.79665536315709
+                -99.18,
+                28.88
               ],
               "handleOut": [
-                -84.98851410292127,
-                43.65194706321321
+                -102.68,
+                28.67
               ],
               "type": "smooth"
             },
             {
               "point": [
-                -87.27535523583394,
-                43.06785251817653
+                -107.5,
+                31.2
               ],
               "handleIn": [
-                -86.64065873455516,
-                43.55824907267414
+                -107.04,
+                29.42
               ],
               "handleOut": [
-                -87.91005173711272,
-                42.57745596367892
+                -107.82,
+                32.44
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -108.2,
+                35.2
+              ],
+              "handleIn": [
+                -108.08,
+                33.98
+              ],
+              "handleOut": [
+                -108.35,
+                36.76
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -107.2,
+                41.2
+              ],
+              "handleIn": [
+                -107.69,
+                39.65
+              ],
+              "handleOut": [
+                -106.79,
+                42.5
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -105.8,
+                45.5
+              ],
+              "handleIn": [
+                -106.39,
+                44.27
+              ],
+              "handleOut": [
+                -105.1,
+                46.97
+              ],
+              "type": "smooth"
+            },
+            {
+              "point": [
+                -100.5,
+                48.5
+              ],
+              "handleIn": [
+                -102.22,
+                48.45
+              ],
+              "handleOut": [
+                -99.23,
+                48.53
               ],
               "type": "smooth"
             }
@@ -1166,19 +1385,19 @@
     }
   },
   "conferenceDisplayNames": {
-    "North Atlantic (NAC)": "North Atlantic (NAC)",
+    "Eastern Athletic (EAC)": "Eastern Athletic (EAC)",
     "ACC": "Atlantic Coast (ACC)",
     "Big Ten": "Big Ten",
     "SEC": "Southeastern (SEC)",
-    "Big Central": "Big Central (BCC)",
+    "Big Eight": "Big Eight (B8)",
     "Southwest (SWC)": "Southwest (SWC)",
     "Pac-10": "Pacific-10 (Pac-10)",
-    "Eastern Athletic (EAC)": "Eastern Athletic (EAC)",
+    "Colonial (CC)": "Colonial Conference (CC)",
     "Mid-American (MAC)": "Mid-American (MAC)",
     "Mid-Central (MCC)": "Mid-Central (MCC)",
-    "Sun Belt": "Sun Belt",
+    "Sun Belt": "Sun Belt (SBC)",
     "Gulf Coast (GCC)": "Gulf Coast (GCC)",
     "Western Athletic (WAC)": "Western Athletic (WAC)",
-    "Mountain West": "Mountain West"
+    "Mountain West": "Mountain West (MWC)"
   }
 }

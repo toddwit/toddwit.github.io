@@ -11,8 +11,10 @@ Thumbs.db
 *.tmp
 *.bak
 
-# Alignment recovery and backups (kept outside repository)
+# Alignment recovery, working research, and backups (kept outside repository)
 backups/
 *_backup/
 *.backup
+cfb/research/
+cfb/proposals/snapshots/
 
