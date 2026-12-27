@@ -1,6 +1,6 @@
 # toddwit.com
 
-Personal website for Todd Wit, hosted via GitHub Pages.
+Personal website for ToddWit, hosted via GitHub Pages.
 
 **Design & Tone:** Clean, minimal, modern editorial design featuring warm off-white tones, dark charcoal typography, and muted blue accents.
 

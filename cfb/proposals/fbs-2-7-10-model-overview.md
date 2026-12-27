@@ -210,8 +210,8 @@ Comprehensive spatial analysis using stadium-level spherical Haversine coordinat
 - **Hawaii Time (HST, UTC-10):** 1 school (0.7%) in Mountain West
 
 ### Key Time Zone Findings
-1. **Four Conferences Have Zero Time-Zone Separation:** Southwest Conference is 100% Central Time; Atlantic Coast Conference, Colonial Conference, and Eastern Athletic Conference are 100% Eastern Time. All 180 matchups within these four leagues have zero time-zone difference.
-2. **Same-Time-Zone Dominance:** 69.2% of all conference matchups occur within the exact same time zone, compared to just 47.6% in the 2026 actual alignment.
+1. **Four Conferences Have Zero Time-Zone Separation:** Southwest Conference is 100% Central Time; Atlantic Coast Conference, Colonial Conference, and Eastern Athletic Conference are 100% Eastern Time. All 180 in-conference opponent pairings within these four leagues have zero time-zone difference.
+2. **Same-Time-Zone Dominance:** 69.2% of all conference opponent pairings occur within the exact same time zone, compared to just 47.6% in the 2026 actual alignment.
 3. **Continental Maximum Clock Difference is 2 Hours:** Occurring solely in the Big Eight (B8), spanning Louisville/Cincinnati in ET to Colorado/Utah/BYU in MT (6 pairings). All other continental conferences have a maximum clock difference of 0 or 1 hour.
-4. **Arizona Early-Season Synchronization:** Arizona does not observe Daylight Saving Time. From August through October, Arizona (UTC-7) operates in exact lockstep with Pacific Daylight Time (PDT, UTC-7). Consequently, all 16 Pac-10 matchups involving Arizona or Arizona State feature zero clock difference during the first half of the season.
+4. **Arizona Early-Season Synchronization:** Arizona does not observe Daylight Saving Time. From August through October, Arizona (UTC-7) operates in exact lockstep with Pacific Daylight Time (PDT, UTC-7). Consequently, all 16 Pac-10 opponent pairings involving Arizona or Arizona State feature zero clock difference during the first half of the season.
 5. **Mountain West & Hawaii:** Hawaii operates at UTC-10 year-round. In early season, continental Mountain schools (MDT, UTC-6) have a 4-hour clock difference with Hawaii; in late season (MST, UTC-7), this becomes a 3-hour difference.
