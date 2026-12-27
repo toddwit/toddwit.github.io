@@ -4933,10 +4933,10 @@ document.addEventListener('click',e=>{
   closeMyAlignmentsPicker();
  }
 });
-async function loadPublishedProposal(proposal){
+async function loadPublishedProposal(proposal,forceNoConfirm){
  if(!proposal||!proposal.file)return;
  const isCurUnsaved=(!activeAlignment.name || activeAlignment.signature!==alignmentSignature());
- if(isCurUnsaved&&!confirm(`Load proposal "${proposal.title}"? Your current alignment will be replaced.`)){
+ if(!forceNoConfirm&&isCurUnsaved&&!confirm(`Load proposal "${proposal.title}"? Your current alignment will be replaced.`)){
   return;
  }
  try{
@@ -5011,7 +5011,7 @@ async function loadProposalsManifest(){
    const norm=req.trim().toLowerCase();
    const match=publishedProposals.find(p=>p.id.toLowerCase()===norm||norm.includes(p.id.toLowerCase())||(p.id==='7x10'&&(norm==='2-7-10'||norm==='fbs-2-7-10'||norm==='fbs2710'||norm==='fbs-2-7-10-model')));
    if(match){
-    await loadPublishedProposal(match);
+    await loadPublishedProposal(match,true);
     loadedFromUrl=true;
    }else if(norm==='1978'||norm==='historical'){
     loadHistorical1978();
