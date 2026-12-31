@@ -4,6 +4,8 @@ cfb/server.py
 
 # Test and review artifacts
 cfb/review_screenshots/
+/homepage-*.png
+/blueprint-*.png
 
 # OS & Editor artifacts
 .DS_Store
