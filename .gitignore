@@ -10,6 +10,7 @@ cfb/review_screenshots/
 Thumbs.db
 *.tmp
 *.bak
+*.docx
 
 # Alignment recovery, working research, and backups (kept outside repository)
 backups/
